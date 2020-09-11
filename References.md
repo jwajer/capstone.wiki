@@ -1,8 +1,5 @@
 References
 
-Kaack, Mario, and Joe Wonohadidjojo. “Create and Manage an Antlet.” Antsle Docs, Antsle, https://docs.antsle.com/antlets/create-and-manage-antlet. Accessed 11 Sept. 2020.
-Mar, Kheng Kok, et al. “Secure Personal Cloud Storage.” 2015 10th International Conference for Internet Technology and Secured Transactions (ICITST), IEEE, 2015, pp. 108–13. DOI.org (Crossref), doi:10.1109/ICITST.2015.7412068.
-Mitra, Susanta, and Somsubhra Gupta. “Mobile Learning under Personal Cloud with a Virtualization Framework for Outcome Based Education.” Education and Information Technologies, vol. 25, no. 3, May 2020, pp. 2129–56. DOI.org (Crossref), doi:10.1007/s10639-019-10043-z.
 Rob, T. “The Personal Cloud.” Linux Journal, vol. 2013, no. 234, Oct. 2013, pp. 104–13.
 
 | | Citation |
@@ -15,5 +12,9 @@ Rob, T. “The Personal Cloud.” Linux Journal, vol. 2013, no. 234, Oct. 2013, 
 | | Article that provides an introduction on private cloud, which is what Antsle is |
 | [4](references#4) | Kaack, Mario, and Joe Wonohadidjojo. “Create and Manage an Antlet.” Antsle Docs, Antsle, https://docs.antsle.com/antlets/create-and-manage-antlet. Accessed 11 Sept. 2020.
 | | Antsle documentation that walks users through how to setup an Antlet, which is a virtualized server on Antsle hardware
-
-Citations to be done before Sunday
+| [5](references#5) | Mar, Kheng Kok, et al. “Secure Personal Cloud Storage.” 2015 10th International Conference for Internet Technology and Secured Transactions (ICITST), IEEE, 2015, pp. 108–13. DOI.org (Crossref), doi:10.1109/ICITST.2015.7412068. Accessed 11 Sept. 2020.
+| | If able to get through inter-library loan, this document would provide information on secure personal cloud storage.
+| [6](references#6) | Mitra, Susanta, and Somsubhra Gupta. “Mobile Learning under Personal Cloud with a Virtualization Framework for Outcome Based Education.” Education and Information Technologies, vol. 25, no. 3, May 2020, pp. 2129–56. DOI.org (Crossref), doi:10.1007/s10639-019-10043-z. Accessed 11 Sept. 2020.
+| | A potentially useful document, that if able to be retrieved via Inter-Library loan, would provide insight on personal cloud mobile learning, which is tangentially close to the objective of my Capstone project.
+| [7](references#7) | Rob, T. “The Personal Cloud.” Linux Journal, vol. 2013, no. 234, Oct. 2013, pp. 104–13. https://dl-acm-org.cobalt.champlain.edu/doi/10.5555/2541292.2541296. Accessed 11 Sept. 2020.
+| | An article from Linux Journal written by Rob T. that provides background and information on the personal cloud
