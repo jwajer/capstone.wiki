@@ -8,5 +8,5 @@ I studied abroad in Dublin, Ireland for the Fall 2019 semester, where the only t
 The main hardware requirement for this project would be an Antsle One, which is a relatively small server sold by Antsle.  It comes preinstalled with edgeLinux and antMan.  antMan is part of Antsle's private cloud solution that deploys antlets (virtual private servers) in a management console right from a web browser.  It can be used to deploy Windows Server, Docker, MySQL, PostgreSQL, Nginx, Apache, Wordpress, and many other applications.  edgeLinux is an operating system built by Antsle specifically for a private cloud application.  It is built off the CentOS kernel, which I am very familiar with due to CNCS courses such as SYS 255 and SYS 265.
 
 # Links
-[[References]]
-[[Topic Decomposition]]
+* [[References]]
+* [[Topic Decomposition]]
