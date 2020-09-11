@@ -1,2 +1,61 @@
 image::https://mindmup-export.s3.amazonaws.com/map.png/out/23d63f70f46111eaadf96f2764ba7c17.map.png?AWSAccessKeyId=ASIASNCK5ADRQDQ355N5&Expires=1599944463&Signature=N6c4yMLgK1vLe4n8Pa23BcbA37U%3D&x-amz-security-token=IQoJb3JpZ2luX2VjEHIaCXVzLWVhc3QtMSJHMEUCIQDqNgIMFXCIyoaAsx9ggTx%2FLFMMlgyZHLArWqlfisnOFgIgc29KMx5vGRuUBpLnwfYz23RwiJ3NyHrILLE5cfte7BIqzwEIehAAGgwxNjU1MTMzMzA5MTUiDBZoPl4ACIxn1bNspCqsARInTlw%2FT9sa36CzK6HtK8xpHECHabkG8NSlECT%2F7xpQC8sbCxeGrNzqf9MfCuo%2FOLVRj8LNQ47BFAe2LUuMdk5Mj%2BYPIXvmsnviERSkViv1NMW5a0ucK0d0Ai49xFIsYdWV%2FFjUDzck8Dvj3ufjbSEbC9RvlrWwLISmcma6AIxazzwEqODbuxVjuOVFP5kcOJ7L14VvPVo7BwNNz9ZxbiL4nY%2FDmyRhhSVzAK8wt%2BDu%2BgU64AEUNZaU56rKlUrrHyQ5TQyDuytL981%2FRrWJ9cARbH%2F6%2FRLc%2Bfz3iRTmLHiII31CxcSC5rjp5q1QKDQ%2FjBttXIuHUCgN%2BPsqUZpPdms2ZU4eURFCwBr73x%2BnrQqDT194amOZE6%2BGAguiuPpYndklRDcuGuoRL2HhGM0uisQWWvkODI5%2Faazq00qB1TvE9nNEzrsh0O9xnU0uqOyfUjp1NpW5dTWIB4CS4ggIGhgZwXk3MmmZmDKgE5OsHAGjyyHxuZoIDOI%2BKAb8BxotGZ68vnGmTXqO0zi9Qwc31SndoD%2Frpg%3D%3D[Mindmup Image of Topic Decomposition]
 This was created with Mindmup for Google Drive and the full map can be found at https://drive.mindmup.com/map/15Kyosd-scmt1UDCrZkKJRAxWGiPQeDnD
+
+# Notes from Mindmup
+
+**Hardware Requirements for Each Antlet**
+
+It's important to determine the hardware requirements for each Antlet when operational, as that will determine the limit of the amount of Antlets that can run at the same time on the Antsle One appliance
+
+**Size and Storage**
+
+An Antsle One is fairly small, so storage shouldn't be a concern.  But if an Antsle Two is purchased for a study abroad location, proper rack mounted storage is important.
+
+**User Testing**
+
+Due to the ongoing COVID-19 pandemic, it is difficult to stress test the environment with multiple users simultaneously
+
+**Multiple Instances Running at Once**
+
+As it will be hopefully eventually be run in a classroom environment, it needs to be determined how many Antlets can run before running into load issues
+
+**Usability**
+
+As the end goal is for the Antsle appliance to be managed in study abroad locations by people who aren't CNCS students, it's important that Antsle is easy for them to use
+
+**Student Access**
+
+How will students access their Antlets?  We would need to find a way to limit access so each student can only see their personal Antlets, rather than everyone's Antlets.
+
+**Antlet Creation**
+
+Antlets are essentially virtual machines in Antsle's private cloud environment.  They can be configured via a web interface.
+
+**Customizability**
+
+It's unknown how customizable the Antlets are prior to deployment, but they can be cloned.
+
+**Other Appliances or Applications**
+
+You can run a variety of applications on Antsle, including by not limited to PostgreSQL, Nagios, Ansible, GitLab, and FreeBSD
+
+**Course Machine Requirements**
+
+As of right now, I don't know what classes will run for study abroad.  So in order to properly test the Capstone project, I would want to know what classes could and will run abroad to make Antlets for those specific courses.
+
+**SYS 320**
+
+One Linux box per student for Bash, one Windows box per student for Powershell
+
+**SEC 335**
+
+Multiple Kali boxes per student, one Windows box per student
+
+**SYS 265**
+
+An entire environment per student, might not be feasible on Antsle
+
+**SEC 350**
+
+An entire environment per student, might not be feasible on Antsle
+
