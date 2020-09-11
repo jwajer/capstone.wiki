@@ -1,6 +1,4 @@
-References
-
-Rob, T. “The Personal Cloud.” Linux Journal, vol. 2013, no. 234, Oct. 2013, pp. 104–13.
+These are my references as of 9/11/20 for my Capstone project.  Subject to change as the project evolves throughout the academic year.
 
 | | Citation |
 | -- | -- |
