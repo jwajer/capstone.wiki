@@ -9,4 +9,5 @@ The main hardware requirement for this project would be an Antsle One, which is 
 
 # Links
 * [[References]]
+* [[Reflections]]
 * [[Topic Decomposition]]
