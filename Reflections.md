@@ -1,0 +1,2 @@
+# Weeks 1 - 5
+During the first five weeks of my Capstone progress, a fair amount of research work has been done and I have figured out what I want my Capstone to be focused on.  In the end, I decided to create a proof of concept environment on Antsle to be used for a study abroad location, such as Dublin, Ireland where I studied abroad, in order to facilitate tech courses while abroad.
