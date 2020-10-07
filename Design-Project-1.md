@@ -5,6 +5,7 @@ In this design project, I am going to configure the Antsle One appliance that wa
 * Create Windows and Linux Antlets
 * Research the cloning process for Antlets
 * Document the above processes
+* Create a demo to show off progress on project
 
 ## Project Plan
 * Milestones and Deliverables
