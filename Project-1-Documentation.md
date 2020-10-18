@@ -9,7 +9,11 @@ Once the Antsle appliance is physically in your hands, setting it up isn't too c
 6. Follow the rest of the onboarding process and wait a few minutes for antMan to restart, login again, and you should see the antMan dashboard
 
 # Creating Antlets
+![image](https://user-images.githubusercontent.com/47866734/96385180-380f6e00-1160-11eb-9e10-2c1dd8954078.png)
+
 Creating your first Antlet is super simple, and I was very surprised by that personally.  Creating a new Antlet is as simple as pressing the green **New antlet** button and selecting a few options, including Name, IP address, how much RAM and virtual CPUs you want to give the Antlet, as well as what template you want to use.  Templates can be compared to ISOs used in more traditional virtual environments such as VMWare.  Templates allow the user to choose what type of Antlet that they want to make.  For this first project, I made one Antlet that was running CentOS 7 and another that was running Windows 10.
+
+![image](https://user-images.githubusercontent.com/47866734/96385212-6ee58400-1160-11eb-8172-c646606af7d8.png)
 
 By default, Antsle gives you three templates that you don't have to download, with several more that you are able to download directly from Antsle as long as your appliance is connected to your network.  The three already on the appliance for me were CentOS-7 - KVM, FreeBSD - KVM, and debian - LXC.  I downloaded the templates for Ubuntu 18.04 and Windows 10.  You also have the option to import a KVM or QEMU image of your own to use in your environment, which is an option that I appreciate.
 
