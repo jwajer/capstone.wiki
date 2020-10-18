@@ -25,7 +25,7 @@ Once your Antlet is created, you can open up the console on the left hand side o
 
 After an Antlet has been created, you can create Antlets using a different method than was discussed previously, which is cloning Antlets.  Cloning Antlets allows a user to quickly create new Antlets from an existing one, and could prove valuable in an education setting as only one Antlet would need to be created for an entire class, as each student could have an Antlet created from the same master template.  That would cut down on configuration time by instructors or study abroad facilitators by a decent margin.  Cloning Antlets is a very quick process, which can be stated by clicking the ellipses button to the right of the Reboot button on your list of Antlets.  Once you clicked that, the option to **Clone this antlet** will appear.  After that, a menu will pop up where you will need to select an Antlet name, IP address, and snapshot name.  Cloning an Antlet works by creating a snapshot of the host Antlet and creating the new Antlet based off of that snapshot.  Once you're all set, create the **Create antlet** button at the bottom of the menu and then the Antlet will have been created.
 
-##Using Antlets
+# Using Antlets
 
 ![image](https://user-images.githubusercontent.com/47866734/96386007-a9055480-1165-11eb-8fb2-069ec67b2efb.png)
 
