@@ -9,7 +9,8 @@ In this design project, I am going to configure the Antsle One appliance that wa
 
 ## Project Plan
 * Milestones and Deliverables
-  * [Project 1 Milestone](https://github.com/jwajer/capstone/projects/1)
+  * [Project 1 Milestone](https://github.com/jwajer/capstone/projects/1) 
+  * [Project 1 Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fd16049c-60ff-4e22-a592-ac580146f7f8)  **Need Champlain login to view**
 * Documentation
   * [[Project 1 Documentation]]
 
