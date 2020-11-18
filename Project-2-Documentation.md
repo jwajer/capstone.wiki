@@ -4,3 +4,6 @@ After receiving the Antsle appliance, it is possible that the software on it is 
 * Run the script upgrade-antMan
 
 The upgrade-antMan script will take a couple of minutes to run, and during this time, you will not have access to your Antlets or to the Antsle's web interface.  Once access to the interface has been restored, login as the root user and you'll be able to see the newly upgraded antMan GUI, which provides far more functionality than the previous version of antMan that was on the appliance.
+
+# Registering Antsle with antHill
+Prior to upgrading the antMan software, the Antsle appliance was unable to connect to antMan, a service provided by Antsle, that among other things, allows a user to reset the root password for their Antsle appliance if they lose it.  This service is optional, and all communication between the Antsle appliance and antHill (therefore Antsle as well) can be stopped by stopping the antHilld service on the appliance.  In order to register the Antsle appliance, you will need to go to anthill.antsle.com, login with your Antsle account, and provide Antsle with the root password and serial number of your Antsle appliance to register it.  Once registered, you will have the option to change the root password of your appliance, as well as purchase an optional subscription (which I did not do).
