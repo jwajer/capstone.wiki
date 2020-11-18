@@ -15,3 +15,6 @@ Prior to upgrading the antMan software, the Antsle appliance was unable to conne
 <img width="856" alt="antHill" src="https://user-images.githubusercontent.com/47866734/99587337-f66c2000-29b6-11eb-888d-fd9c19a4ac91.PNG">
 
 The above screenshot shows what antHill looks like when a server has been enrolled in the service.  The blacked out portion is the serial number, which I have obscured for privacy reasons.  Once a server has been enrolled in antHill, you are able to reset the password for the appliance itself, reconfigure the appliance, and unenroll the server in the antHill service.
+
+# Testing the Limits of the Antsle Appliance
+One of the main goals of Design Project 2 is to determine the limits of this particular Antsle appliance, which is equipped with a quad core CPU, 16 GB of RAM, and 2x 500 GB SSDs.
