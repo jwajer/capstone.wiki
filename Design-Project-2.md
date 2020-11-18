@@ -6,10 +6,10 @@ In this design project, I am going to upgrade and test the Antsle One appliance 
 
 ## Project Plan
 * Milestones and Deliverables
-* * [[Project 2 Milestone]]
-* * [[Project 2 Panopto Video]] **Need Champlain login to view**
+  * [[Project 2 Milestone]]
+  * [[Project 2 Panopto Video]] **Need Champlain login to view**
 * Documentation
-* * [[Project 2 Documentation]]
-* * [[References]]
+  * [[Project 2 Documentation]]
+  * [[References]]
 
 ## Conclusion
