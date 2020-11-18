@@ -1,0 +1,2 @@
+# Upgrading software on the Antsle Appliance
+After receiving the Antsle appliance, it is possible that the software on it is not up to date with the most recent version.  The antMan (0.9.3) and edgeLinux (0.5.0) that came shipped with the Antsle appliance that I'm using has a known issue that doesn't allow upgrades to software from within the GUI.
