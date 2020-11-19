@@ -22,3 +22,21 @@ One of the main goals of Design Project 2 is to determine the limits of this par
 <img width="403" alt="Usage" src="https://user-images.githubusercontent.com/47866734/99590461-5f559700-29bb-11eb-85a4-7cd61040232b.PNG">
 
 When the above resource usage screenshot was taken, there were no applications or packages being installed.  This leads me to believe that with the Antsle appliance that I have been provided, eight separate Antlets appears to be a relatively hard limit in terms.  This number obviously is not ideal for a classroom environment, but in spite of the low amount of Antlets that can be hosted on this particular Antsle appliance, I will still be able to simulate classroom workflows, albeit on a smaller scale than what would be done in a real Champlain College class.
+
+# Simulating a Classroom Environment
+Another goal of Design Project 2 was to simulate a classroom environment.  Due to the limitations of the hardware outlined in the above section, I had to limit the amount of Antlets to be tested as a student environment.  I created four CentOS web server Antlets and four Windows 10 Desktop Antlets.  Below, I will detail exactly what I did to each of the Antlets, sectioned by OS.
+
+CentOS
+* Renamed the hostnames to match the Antlet names (CentOS-1 - CentOS-4)
+* Created one new sudo user on each Antlet (student1 - student4)
+* Installed openssh to allow students to SSH into them from Windows
+* Installed httpd to allow the creation of web server
+* Created test index page in /var/www/html
+* Installed tree as a stress test for hardware testing prior to cloning
+* Installed nano as my preferred text editor
+
+Windows
+* Installed Wireshark as a stress test for hardware testing prior to cloning
+* Created one new user on each Antlet (student1 - student4)
+* Installed PuTTY to act as an SSH client for students
+* Ensured I could navigate to each of the test web pages
