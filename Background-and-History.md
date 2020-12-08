@@ -9,3 +9,6 @@ In late November of 2015, Antsle announced the development of a cost-effective h
 # _Study Abroad Background and History_
 
 Studying abroad is a concept that has been around for several centuries, with the first record of a person studying abroad being in 1190, when Emo of Friesland traveled from Holland to study at the University of Oxford (Lee).  Many centuries later in 1754, Swiss diplomat Emmerich de Vattel advocated for the exchange of professors among various nations to benefit the exchange of cultures and increase of security of nations (Lee).  French educator Marc-Antoine Jullien asked King Louis XVI in 1792 to create a worldwide education commission comprised of various nations to foster peace and cooperation between said nations (Lee).  The first study abroad program in the United States was created in 1923 at the University of Delaware at the urging of Professor Raymond Kirkbride ("Our History").  This study abroad group was consisted of eight students who studied in Paris, France ("Our History").  Today, study abroad is a fairly common affair, with over 50% of Champlain students study abroad in some form, whether that be at a Champlain satellite campus or a third-party program (“Study Abroad”).  This capstone project acts as a synthesis of study abroad with technology to use the latter to benefit the former.
+
+# _References_
+[[References]]
