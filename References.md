@@ -26,5 +26,5 @@ These are my references as of 10/18/20 for my Capstone project.  Subject to chan
 | | An article from the University of Delaware that discusses their history as the first American university with a study abroad program
 | [12](references#12) | Rob, T. “The Personal Cloud.” Linux Journal, vol. 2013, no. 234, Oct. 2013, pp. 104–13. https://dl-acm-org.cobalt.champlain.edu/doi/10.5555/2541292.2541296. Accessed 11 Sept. 2020.
 | | An article from Linux Journal written by Rob T. that provides background and information on the personal cloud
-| [13](references#13) | Study Abroad | Student Life | Champlain College. https://www.champlain.edu/student-life/study-abroad. Accessed 2 Nov. 2020.
+| [13](references#13) | Study Abroad Student Life Champlain College. https://www.champlain.edu/student-life/study-abroad. Accessed 2 Nov. 2020.
 | | Champlain College's page about their study abroad program
