@@ -10,6 +10,7 @@ The main hardware requirement for this project would be an Antsle One, which is 
 # Links
 * [[References]]
 * [[Reflections]]
+* [[Capstone Implementation Weekly Reflections]]
 * [[Topic Decomposition]]
 * [[Design Project 1]]
 * [[Design Project 2]]
