@@ -11,5 +11,6 @@ Before running any PowerShells scripts, you will likely need to change the execu
 2. Run the command Set-ExecutionPolicy unrestricted
 3. Close PowerShell and run some scripts
 
-The first script involves sending an email from within a PowerShell script from a mail server on Champlain's local network to the student's school email.  It is a fairly simple script that's only around a dozen lines in length, but nonetheless forms an important foundation for the work to come in the course in regards to PowerShell.
+## Script 1 - Sending an Email
+The first script involves sending an email from within a PowerShell script from a mail server on Champlain's local network to the student's school email.  It is a fairly simple script that's only around a dozen lines in length, but nonetheless forms an important foundation for the work to come in the course in regards to PowerShell.  Linked below is the script itself, where I have commented each section of the script with its purpose, making it easily replicated by other students or instructors in the future.
 
