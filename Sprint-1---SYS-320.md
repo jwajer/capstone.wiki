@@ -1,0 +1,2 @@
+# Sprint 1 - SYS 320
+The first sprint of the Spring 2021 semester was focused on determining whether SYS 320, Automation & Scripting, can be run on the Antsle appliance.  In order to test this, I met with Duane Dunston, the professor for the course at Champlain College to determine the technical requirements for the course.  Through our discussion, Duane told me that all of the students need is one Windows 10 VM and one CentOS VM.  Thankfully, that's the exact setup that I had created within the Antsle appliance last semester, so the environment was all ready to go.
