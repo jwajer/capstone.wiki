@@ -1,15 +1,16 @@
-# Project 2 - Upgrading and Testing the Antsle Appliance
-In this design project, I am going to upgrade and test the Antsle One appliance that was sent to me by Adam Goldstein to hopefully better determine what the computational limits of the Antsle appliance that I have are.  The major steps and deliverables of this project are:
-* Upgrade the software on the Antsle
-* Simulate a small classroom environment
-* Determine the computational limits of the Antsle appliance
+# Sprint 1 - SYS 320
+In the first sprint of the Spring 2021 semester, I implemented and tested work that students are expected to complete while taking SYS 320 - Automation & Scripting within the Antsle virtual environment.  This was done in order to determine the feasibility of running SYS 320 from an Antsle appliance or other similar appliance at study abroad locations such as Champlain's satellite campus in Dublin.  The major objectives of this sprint were:
+* Work with Duane to implement SYS 320 curriculum in Antsle
+* Determine what resources are needed for each student in the course
+* Create a small scale version of the class and run through a few labs
+* Demo the above results
 
 ## Project Plan
 * Milestones and Deliverables
-  * [Project 2 Milestone](https://github.com/jwajer/capstone/projects/2)
-  * [Project 2 Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6afd1af1-b923-4971-b3a5-ac78018abbf1) **Need Champlain login to view**
+  * [Sprint 1 Milestone](https://github.com/jwajer/capstone/projects/6)
+  * [Sprint 1 Panopto Video]() **Need Champlain login to view**
 * Documentation
-  * [[Project 2 Documentation]]
+  * [[Sprint 1 SYS 320 Documentation]]
   * [[References]]
 
 ## Conclusion
