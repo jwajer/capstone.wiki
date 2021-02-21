@@ -54,6 +54,8 @@ Once the above fix has been applied, or if the fix wasn't needed at all, you can
 1. Run Install-Module Posh-SSH
 2. Run Get-Command -Module Posh-SSH
 
+The full script summarized above can be found **[HERE](https://github.com/jwajer/capstone/blob/master/SSH.ps1)**
+
 # Bash
 Once I was finished testing PowerShell, I moved onto the second section of the course, Bash scripting.  Unlike PowerShell, I tested PowerShell on the CentOS Antlet as Bash scripting is typically done on Linux machines.  Similar to PowerShell, I went through the first couple of weeks of the curriculum on Bash scripting, re-creating the scripts that Duane would want students to execute during the course.  To avoid unnecessary cluttering of documentation, I won't go over each of the scripts line by line here, but instead I provide a summary of the scripts' purpose and will link the scripts within the documentation, which have been uploaded to this GitHub repository.  
 
