@@ -3,6 +3,17 @@ The first sprint of the Spring 2021 semester was focused on determining whether 
 
 In order to replicate this course within the Antsle environment, Duane provided me with the first few weeks of material from both the Bash and PowerShell sections of the course, each of which make up half of the course.  After reviewing the material provided to me by Duane, I noticed that while the PowerShell section was relatively similar to what I remember, the Bash section of the course was much different.  This was mainly due to the introduction of learning about Wireguard, an open-source VPN solution.  During this first sprint, I implemented the labs that Duane provided on the Antlets to determine the feasibility of running the class in an Antsle based environment.  At the end of this documentation, I will give my final opinion on the feasibility of running the class within an Antsle based environment.
 
+# Creating the Antlets
+Antlet creation has been covered in previous documentation, but I thought it best to go over the topic again here to decrease the amount of page changing that is necessary in replicating my work for the SYS 320 course.  The process to create Antlets is as follows:
+
+1. Log into the Antsle appliance's antMan GUI
+2. On the home page go to where it says **antlets** and click the green **+Create** button on the right hand side
+![image](https://user-images.githubusercontent.com/47866734/108635352-0596ba00-744d-11eb-9d26-e9609c2e9400.png)
+3. Name the Antlet and select the template (equivalent to ISO) that you want to use.  You can also change the amount of RAM and virtual CPU cores assigned here as well
+![image](https://user-images.githubusercontent.com/47866734/108635407-3b3ba300-744d-11eb-819a-986e9ca384ac.png)
+![image](https://user-images.githubusercontent.com/47866734/108635420-4bec1900-744d-11eb-9d76-43099569252a.png)
+4. Once you're all set, click the green **Create antlet** button at the bottom and the Antlet will be made for you
+
 # Powershell
 The first section that I tested was PowerShell as that was what I was more familiar with compared to Bash.  PowerShell is taught second in the course that Duane currently teaches, but was taught first in the version of the course that I took in Dublin.  I went through the first few weeks worth of labs and ran them on the Antsle appliance.  To avoid unnecessary cluttering of documentation, I won't go over each of the scripts line by line, but instead I provide a summary of the scripts' purpose and will also post links to the scripts within the documentation, which will be uploaded to this GitHub repository.
 
