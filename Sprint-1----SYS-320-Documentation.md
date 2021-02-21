@@ -28,8 +28,14 @@ Before running any PowerShells scripts, you will likely need to change the execu
 ## Script 1 - Sending an Email
 The first script involves sending an email from within a PowerShell script from a mail server on Champlain's local network to the student's school email.  It is a fairly simple script that's only around a dozen lines in length, but nonetheless forms an important foundation for the work to come in the course in regards to PowerShell.  Linked below is the script itself, where I have commented each section of the script with its purpose, making it easily replicated by other students or instructors in the future.
 
+The full script summarized above can be found **[HERE](https://github.com/jwajer/capstone/blob/master/SendMail.ps1)**
+
 ## Script 2 - Parsing Threat Intelligence
 The second script is the most involved script of the three, and it also takes the most amount of time and computational resources to process.  The script's purpose is to download two files from websites that contain malicious IP addresses.  These IP addresses are then collated and added into an IP list, which is then purged of duplicates.  After the duplicates have been purged, the IP addresses are placed into the syntax iptables -A INPUT -s IP -j DROP.  This is done so that the .bash file created can be run and the IPs can be added to a ban list on a user's firewall. 
+
+The full script summarized above can be found **[HERE](https://github.com/jwajer/capstone/blob/master/ThreatParse.ps1)**
+
+The above script also generates several files, which are called **[bad-ips.tmp](https://github.com/jwajer/capstone/blob/master/bad-ips.tmp)**, **[compromised-ips.txt](https://github.com/jwajer/capstone/blob/master/compromised-ips.txt)**, **[emerging-botcc.rules](https://github.com/jwajer/capstone/blob/master/emerging-botcc.rules)**, and 
 
 ## Script 3 - SSH
 The third and final PowerShell script involves creating an SSH session with a partner VM, which in this case was the corresponding student's CentOS Antlet.  Once the SSH session has been generated, the user is able to run commands on the remote host and receive the output of said commands.  The user can also use SCP to send or receive files to/from the remote host.  In order to run and execute this script, there are some prerequisites that are necessary which are detailed below:
