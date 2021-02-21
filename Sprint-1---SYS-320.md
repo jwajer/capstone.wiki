@@ -14,6 +14,7 @@ Antlet creation has been covered in previous documentation, but I thought it bes
 ![image](https://user-images.githubusercontent.com/47866734/108635420-4bec1900-744d-11eb-9d76-43099569252a.png)
 4. Once you're all set, click the green **Create antlet** button at the bottom and the Antlet will be made for you
 
+**NOTE:** Ideally I would assignmore RAM and virtual CPU cores to the Windows Antlet specifically, but the Antsle appliance that has been provided to me only has 4 cores and 16 GB of RAM, limiting the amount of Antlets that can be run on the appliance significantly compared to what is desired for a class
 # Powershell
 The first section that I tested was PowerShell as that was what I was more familiar with compared to Bash.  PowerShell is taught second in the course that Duane currently teaches, but was taught first in the version of the course that I took in Dublin.  I went through the first few weeks worth of labs and ran them on the Antsle appliance.  To avoid unnecessary cluttering of documentation, I won't go over each of the scripts line by line, but instead I provide a summary of the scripts' purpose and will also post links to the scripts within the documentation, which will be uploaded to this GitHub repository.
 
