@@ -29,3 +29,7 @@ It is possible that you will encounter issues while installing NuGet as I did.  
 3. Set strong cryptography on 32 bit .Net framework by running **Set-ItemProperty -Path 'HKLM:\SOFTWARE\Microsoft\.NetFramework\v4.0.30319' -Name 'SchUseStrongCrypto' -Value '1' -Type DWord**
 4. Run the command **[Net.ServicePointManager]::SecurityProtocol** once again and you should see that TLS 1.2 is now supported
 5. Run the command find-module *ssh* once again and press Y to install NuGet, which should work now
+
+Once the above fix has been applied, or if the fix wasn't needed at all, you can now install the necessary PowerShell package and create the third PowerShell script:
+1. Run Install-Module Posh-SSH
+2. Run Get-Command -Module Posh-SSH
