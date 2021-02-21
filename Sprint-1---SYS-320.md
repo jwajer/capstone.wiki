@@ -33,3 +33,9 @@ It is possible that you will encounter issues while installing NuGet as I did.  
 Once the above fix has been applied, or if the fix wasn't needed at all, you can now install the necessary PowerShell package and create the third PowerShell script:
 1. Run Install-Module Posh-SSH
 2. Run Get-Command -Module Posh-SSH
+
+# Bash
+Once I was finished testing PowerShell, I moved onto the second section of the course, Bash scripting.  Unlike PowerShell, I tested PowerShell on the CentOS Antlet as Bash scripting is typically done on Linux machines.  Similar to PowerShell, I went through the first couple of weeks of the curriculum on Bash scripting, re-creating the scripts that Duane would want students to execute during the course.  To avoid unnecessary cluttering of documentation, I won't go over each of the scripts line by line, but instead I provide a summary of the scripts' purpose and will also post links to the scripts within the documentation, which will be uploaded to this GitHub repository.
+
+## Creating Menus
+One of the major tasks that occurs within the Bash segment of SYS 320 is creating menus within Bash to make it easier for users who might not be familiar with Linux to accomplish tasks.  The first script that I created was a menu script that allows users to execute a variety of administrative and VPN related tasks.  The admin section of the menu allows a user to see what is running on the system at that given time as well as see inbound and outbound connections.  The VPN menu section of the menu script allows add or delete VPN users, as well as go back to either the main menu or admin menu.
