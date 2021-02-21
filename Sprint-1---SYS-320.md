@@ -9,6 +9,7 @@ In the first sprint of the Spring 2021 semester, I implemented and tested work t
 * Milestones and Deliverables
   * [Sprint 1 Milestone](https://github.com/jwajer/capstone/projects/6)
   * [Sprint 1 Panopto Video]() **Need Champlain login to view**
+  * [[Capstone Implementation Weekly Reflections]]
 * Documentation
   * [[Sprint 1  - SYS 320 Documentation]]
   * [[References]]
