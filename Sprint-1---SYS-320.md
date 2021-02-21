@@ -14,3 +14,18 @@ Before running any PowerShells scripts, you will likely need to change the execu
 ## Script 1 - Sending an Email
 The first script involves sending an email from within a PowerShell script from a mail server on Champlain's local network to the student's school email.  It is a fairly simple script that's only around a dozen lines in length, but nonetheless forms an important foundation for the work to come in the course in regards to PowerShell.  Linked below is the script itself, where I have commented each section of the script with its purpose, making it easily replicated by other students or instructors in the future.
 
+## Script 2 - Parsing Threat Intelligence
+The second script is the most involved script of the three, and it also takes the most amount of time and computational resources to process.  The script's purpose is to download two files from websites that contain malicious IP addresses.  These IP addresses are then collated and added into an IP list, which is then purged of duplicates.  After the duplicates have been purged, the IP addresses are placed into the syntax iptables -A INPUT -s IP -j DROP.  This is done so that the .bash file created can be run and the IPs can be added to a ban list on a user's firewall. 
+
+## Script 3 - SSH
+The third and final PowerShell script involves creating an SSH session with a partner VM, which in this case was the corresponding student's CentOS Antlet.  Once the SSH session has been generated, the user is able to run commands on the remote host and receive the output of said commands.  The user can also use SCP to send or receive files to/from the remote host.  In order to run and execute this script, there are some prerequisites that are necessary which are detailed below:
+1. Open up an admin PowerShell window
+2. Run the command find-module *ssh*
+3. You will be asked to install NuGet, press Y to install
+
+It is possible that you will encounter issues while installing NuGet as I did.  Below I will list the steps that I found that were able to fix this issue for me:
+1. Run the command **[Net.ServicePointManager]::SecurityProtocol** to find the security protocols defined in the system.  If a TLS version below 1.2 is listed, proceed with the rest of the steps
+2. Set strong cryptography on 64 bit .Net framework by running **Set-ItemProperty -Path 'HKLM:\SOFTWARE\Wow6432Node\Microsoft\.NetFramework\v4.0.30319' -Name 'SchUseStrongCrypto' -Value '1' -Type DWord**
+3. Set strong cryptography on 32 bit .Net framework by running **Set-ItemProperty -Path 'HKLM:\SOFTWARE\Microsoft\.NetFramework\v4.0.30319' -Name 'SchUseStrongCrypto' -Value '1' -Type DWord**
+4. Run the command **[Net.ServicePointManager]::SecurityProtocol** once again and you should see that TLS 1.2 is now supported
+5. Run the command find-module *ssh* once again and press Y to install NuGet, which should work now
