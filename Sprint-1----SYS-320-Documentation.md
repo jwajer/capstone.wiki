@@ -35,7 +35,7 @@ The second script is the most involved script of the three, and it also takes th
 
 The full script summarized above can be found **[HERE](https://github.com/jwajer/capstone/blob/master/ThreatParse.ps1)**
 
-The above script also generates several files, which are called **[bad-ips.tmp](https://github.com/jwajer/capstone/blob/master/bad-ips.tmp)**, **[compromised-ips.txt](https://github.com/jwajer/capstone/blob/master/compromised-ips.txt)**, **[emerging-botcc.rules](https://github.com/jwajer/capstone/blob/master/emerging-botcc.rules)**, and 
+The above script also generates several files, which are called **[bad-ips.tmp](https://github.com/jwajer/capstone/blob/master/bad-ips.tmp)**, **[compromised-ips.txt](https://github.com/jwajer/capstone/blob/master/compromised-ips.txt)**, **[emerging-botcc.rules](https://github.com/jwajer/capstone/blob/master/emerging-botcc.rules)**, and **[iptables.bash](https://github.com/jwajer/capstone/blob/master/iptables.bash)**.
 
 ## Script 3 - SSH
 The third and final PowerShell script involves creating an SSH session with a partner VM, which in this case was the corresponding student's CentOS Antlet.  Once the SSH session has been generated, the user is able to run commands on the remote host and receive the output of said commands.  The user can also use SCP to send or receive files to/from the remote host.  In order to run and execute this script, there are some prerequisites that are necessary which are detailed below:
