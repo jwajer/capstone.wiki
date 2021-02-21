@@ -28,5 +28,5 @@ These are my references as of 10/18/20 for my Capstone project.  Subject to chan
 | | An article from Linux Journal written by Rob T. that provides background and information on the personal cloud
 | [13](references#13) | Study Abroad Student Life Champlain College. https://www.champlain.edu/student-life/study-abroad. Accessed 2 Nov. 2020.
 | | Champlain College's page about their study abroad program
-| [14](references#14) | Unable to install NuGet provider for PowerShell. Tajran, A. (2020, April 15). Unable to install NuGet provider for PowerShell. ALI TAJRAN. https://www.alitajran.com/unable-to-install-nuget-provider-for-powershell/. Accessed 21 Feb. 2021.
+| [14](references#14) | Tajran, A. (2020, April 15). Unable to install NuGet provider for PowerShell. ALI TAJRAN. https://www.alitajran.com/unable-to-install-nuget-provider-for-powershell/. Accessed 21 Feb. 2021.
 | | An article from Ali Tajran detailing how to fix an issue that didn't allow the installation of the NuGet package
