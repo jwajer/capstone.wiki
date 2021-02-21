@@ -6,7 +6,7 @@ In order to replicate this course within the Antsle environment, Duane provided 
 This documentation will be kept somewhat brief due to the fact that the majority of this sprint focused around creating scripts and programs in Bash and PowerShell.  Although the documentation may be short, I will link the scripts and programs that I created within the documentation, each of which has been vigorously commented and are able to be replicated as a result.  These comments provide the user with understanding on what each section of the respective script does without them needing to look up the commands online.  I did this to supplement the summaries of each of the scripts that I have made within this documentation.
 
 # Creating the Antlets
-Antlet creation has been covered in previous documentation, but I thought it best to go over the topic again here to decrease the amount of page changing that is necessary in replicating my work for the SYS 320 course.  The process to create Antlets is as follows:
+Antlet creation has been covered in previous documentation, but I thought it best to go over the topic again here to decrease the amount of page changing that is necessary in replicating my work for the SYS 320 course.  For SYS 320, each student needs one Windows 10 Antlet and one CentOS Linux Antlet.  The process to create Antlets is as follows:
 
 1. Log into the Antsle appliance's antMan GUI
 2. On the home page go to where it says **antlets** and click the green **+Create** button on the right hand side
