@@ -44,5 +44,17 @@ Once the prep work has been completed, we can now move onto the bulk of the lab:
 In the version of the lab that I did, we were provided ISOs that had HAProxy already installed, but in Antsle, we have to install the HAProxy package, which can be done by running the command **yum install haproxy**.  Once HAProxy has been installed, the next step is to configure the load balancing for HAProxy in the haproxy.cfg file.  Just in case any mistakes are made, make a copy of the haproxy.cfg file with the following command:
 * **cp /etc/haproxy/haproxy.cfg /etc/haproxy/haproxy.cfg.bak**
 
+Once the backup of the config file has been made, edit the haproxy.cfg file and make the following changes in the #define frontend section:
+* Rename the frontend variable value to **web-srv-pool-1** (Creates a VIP group for server pools called web-srv-pool-1)
+* If not already done, change the bind to **bind *:80** (Server pool will use HAProxy IP with port 80)
+* Change the default_backend variable to **web_servers** (Backend server group is web_servers)
 
+After the frontend has been defined, now it's time to move to the #define backend section and make the following changes:
+* Change the backend variable to **web_servers** (Reflects change to #define frontend)
+* If not already done, change the balance variable value to **balance roundrobin** (Roundrobin method is load server 1, then 2, then 1, then 2)
+* Remove the server lines and add the following two lines:
+  * server CentOS-1 10.1.1.10:80
+  * server CentOS-2 10.1.1.12:80
+
+Save and exit the haproxy.cfg file and restart the haproxy service.  After restarting the service, check the status of haproxy to make sure it's active.
 
