@@ -22,6 +22,7 @@ Antlet creation has been covered in previous documentation, but I thought it bes
 HAProxy is a free and open-source software that allows for the creation of a high availability load balancer and proxy server for TCP and HTTP based applications that allows requests to be given to multiple backend servers reached through a single frontend server.  The way that we are going to use HAProxy is to load balance two web servers that were already built, specifically CentOS-1 and CentOS-2.  In order to test this functionality, we need to create a new CentOS Antlet to serve as the frontend for HAProxy, which I called HA-1.  Before getting started with the lab in earnest, there may be some prep work that will need to be done on the Antlets.  This prep work (if not done already) is detailed below and divided into two sections; one for all Antlets and the other for only CentOS-1 and CentOS-2:
 
 **All Antlets:**
+* yum update
 * yum install nano
 * yum install firewalld
 * systemctl start firewalld
@@ -36,3 +37,12 @@ HAProxy is a free and open-source software that allows for the creation of a hig
 * systemctl start httpd
 * systemctl status httpd
 * Make sure you can browse to both of the server IP addresses from the Windows Antlet
+
+Once the prep work has been completed, we can now move onto the bulk of the lab: configuring load balancing with HAProxy.
+
+## Configuring Load Balancing in HAProxy
+In the version of the lab that I did, we were provided ISOs that had HAProxy already installed, but in Antsle, we have to install the HAProxy package, which can be done by running the command **yum install haproxy**.  Once HAProxy has been installed, the next step is to configure the load balancing for HAProxy in the haproxy.cfg file.  Just in case any mistakes are made, make a copy of the haproxy.cfg file with the following command:
+* **cp /etc/haproxy/haproxy.cfg /etc/haproxy/haproxy.cfg.bak**
+
+
+
