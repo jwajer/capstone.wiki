@@ -32,5 +32,7 @@ HAProxy is a free and open-source software that allows for the creation of a hig
 * yum install httpd
 * firewall-cmd --permanent --add-port=80/tcp
 * firewall-cmd --reload
+* Create a text file called index.html in the /var/www/html directory on CentOS-1 and CentOS-2 that tells the user what server it is
 * systemctl start httpd
 * systemctl status httpd
+* Make sure you can browse to both of the server IP addresses from the Windows Antlet
