@@ -24,21 +24,37 @@ Cisco Packet Tracer is a visual simulation tool made by Cisco that allows users 
 ## Packet Tracer Review Lab (Lab 1-2)
 The first lab that I chose to test in the Antsle environment was the first lab that I completed in the course that required the use of Cisco Packet Tracer.  It only had one router, two switches, and two computers, so it wasn't nearly as complex as the labs later in the semester were.  I will walk through the process of completing the lab step by step below:
 1. Open up Cisco Packet Tracer and create a new file
-2. In the lower left-hand corner of the screen, there should be a series of 6 icons beneath the time spent in Packet Tracer.  Click on the first icon (image of router and switch) and drag 1 Cisco 1841 Router and 2 Cisco 2960-24 Switches onto the workspace
-3. Click on the second icon (image of laptop and server) and drag 1 laptop and 1 server onto the workspace
-4. Click on the lightning bolt icon and select the third cable from the left ("Straight Through") cables and connect the laptop and server to the switches, then the switches to the router.  I used FA 0/0 on the switches for the Router connection and then FA 0/1 on the switches for connections to the individual machines.  On the Router, FA 0/0 was for Foster and FA 0/1 was for Skiff.
-5. Double click on the Router and go under Config, and then to Interface FA 0/0.  For 0/0, use 192.168.1.1 for IP and 255.255.255.0 for the subnet mask.
-5. Repeat the same process for FA 0/1, but change the IP to 192.168.3.1
-6. For the server and laptop, double click on them and under Config > Global > Settings, put the gateway address for the router in as the gateway
-7. For the laptop, under Config > Interface > FA 0/0, put 192.168.1.2 for the IP and 255.255.255.0 for the subnet mask
-8. For the server, under Config > Interface > FA 0/0, put 192.168.3.2 for the IP and 255.255.255.0 for the subnet mask
-9. To re-name items in the workspace, double click on the existing name and type in the new name
-10. To make sure everything is working correctly, double click on the laptop, go to Desktop > Command Prompt and ping the server.  The first ping request might fail, but the other three should succeed.  Try it again and all 4 ping requests should go through.
+2. In the lower left-hand corner of the screen, there should be a series of 6 icons beneath the time spent in Packet Tracer.  Click on the first icon (image of router and switch) and drag 1 Cisco 1841 Router onto the workspace
+3. In the bottom tray of icons, click the second icon (looks like a box) and drag 2 Cisco 2960-24 Switches onto the workspace
+4. Click on the second icon (image of laptop and server) and drag 1 laptop and 1 server onto the workspace
+5. Click on the lightning bolt icon and select the third cable from the left ("Straight Through") cables and connect the laptop and server to the switches, then the switches to the router.  I used FA 0/0 on the switches for the Router connection and then FA 0/1 on the switches for connections to the individual machines.  On the Router, FA 0/0 was for Foster and FA 0/1 was for Skiff.
+6. Double click on the Router and go under Config, and then to Interface FA 0/0.  For 0/0, use 192.168.1.1 for IP and 255.255.255.0 for the subnet mask.
+7. Repeat the same process for FA 0/1, but change the IP to 192.168.3.1
+8. For the server and laptop, double click on them and under Config > Global > Settings, put the gateway address for the router in as the gateway
+9. For the laptop, under Config > Interface > FA 0/0, put 192.168.1.2 for the IP and 255.255.255.0 for the subnet mask
+10. For the server, under Config > Interface > FA 0/0, put 192.168.3.2 for the IP and 255.255.255.0 for the subnet mask
+11. To re-name items in the workspace, double click on the existing name and type in the new name
+12. To make sure everything is working correctly, double click on the laptop, go to Desktop > Command Prompt and ping the server.  The first ping request might fail, but the other three should succeed.  Try it again and all 4 ping requests should go through.
 
 When finished with the above lab, the end result should resemble the below image.
 ![image](https://user-images.githubusercontent.com/47866734/111044042-35b1f700-8414-11eb-882f-fe82d562e3cd.png)
 
 ## Champlain Example NAT Lab (Lab 5-3) 
+NAT, or Network Address Translation, is the method of remapping one IP address space into another IP address space by modifying information in the IP header of packets when in transit across a routing device.  This technique is commonly employed in homes and businesses using IPv4 to map the private IP addresses (10.x.x.x, 172.16.x.x, and 192.168.x.x) to a public IP address so that those devices can reach the greater Internet.  This lab's purpose is to take what was learned in the previous NAT configuration labs and apply them in a small mock-up of the Champlain and CNCS infrastructure.  We were given a base Packet Tracer file to start, so as most people don't have that file, I will detail what is needed below:
+* 4 PCs
+* 2 Servers
+* 3 2960-24 Switches
+* 3 2911 Routers
+* 1 Switch-PT
+* 2 2811 Routers
+* 1 Server-PT
+* The two 2811 Routers are connected by Cross-Through cabling, everything else uses Straight-Through Cabling
+
+The layout of the lab workspace should resemble the below screenshot:
+![image](https://user-images.githubusercontent.com/47866734/111051212-62b7d700-841f-11eb-95d6-5cdb7246cac2.png)
+
+The IP address and subnet information for each device can be viewed below:
+![image](https://user-images.githubusercontent.com/47866734/111051179-23898600-841f-11eb-8d2e-950b7bcc7349.png)
 
 # HAProxy Load Balancer
 HAProxy is a free and open-source software that allows for the creation of a high availability load balancer and proxy server for TCP and HTTP based applications that allows requests to be given to multiple backend servers reached through a single frontend server.  The way that we are going to use HAProxy is to load balance two web servers that were already built, specifically CentOS-1 and CentOS-2.  In order to test this functionality, we need to create a new CentOS Antlet to serve as the frontend for HAProxy, which I called HA-1.  Before getting started with the lab in earnest, there may be some prep work that will need to be done on the Antlets.  This prep work (if not done already) is detailed below and divided into two sections; one for all Antlets and the other for only CentOS-1 and CentOS-2:
