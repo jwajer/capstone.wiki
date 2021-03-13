@@ -18,6 +18,26 @@ Antlet creation has been covered in previous documentation, but I thought it bes
 
 **NOTE:** Ideally I would assignmore RAM and virtual CPU cores to the Windows Antlet specifically, but the Antsle appliance that has been provided to me only has 4 cores and 16 GB of RAM, limiting the amount of Antlets that can be run on the appliance significantly compared to what is desired for a class.
 
+# Cisco Packet Tracer
+Cisco Packet Tracer is a visual simulation tool made by Cisco that allows users to create virtual networks to imitate a network without needing the equipment to setup a network.  It simulates the configuration of Cisco routers and switches using a simulated command line interface, and allows users to create entire subnets and networks using the software.  The version of Packet Tracer used for this sprint was 7.2.1, which was provided as a part of the NET 330 course that I was enrolled in.  For this sprint, I chose 3 labs from different points of the semester that utilized Packet Tracer and re-created them in the Antsle environment.
+
+## Packet Tracer Review Lab
+The first lab that I chose to test in the Antsle environment was the first lab that I completed in the course that required the use of Cisco Packet Tracer.  It only had one router, two switches, and two computers, so it wasn't nearly as complex as the labs later in the semester were.  I will walk through the process of completing the lab step by step below:
+1. Open up Cisco Packet Tracer and create a new file
+2. In the lower left-hand corner of the screen, there should be a series of 6 icons beneath the time spent in Packet Tracer.  Click on the first icon (image of router and switch) and drag 1 Cisco 1841 Router and 2 Cisco 2960-24 Switches onto the workspace
+3. Click on the second icon (image of laptop and server) and drag 1 laptop and 1 server onto the workspace
+4. Click on the lightning bolt icon and select the third cable from the left ("Straight Through") cables and connect the laptop and server to the switches, then the switches to the router.  I used FA 0/0 on the switches for the Router connection and then FA 0/1 on the switches for connections to the individual machines.  On the Router, FA 0/0 was for Foster and FA 0/1 was for Skiff.
+5. Double click on the Router and go under Config, and then to Interface FA 0/0.  For 0/0, use 192.168.1.1 for IP and 255.255.255.0 for the subnet mask.
+5. Repeat the same process for FA 0/1, but change the IP to 192.168.3.1
+6. For the server and laptop, double click on them and under Config > Global > Settings, put the gateway address for the router in as the gateway
+7. For the laptop, under Config > Interface > FA 0/0, put 192.168.1.2 for the IP and 255.255.255.0 for the subnet mask
+8. For the server, under Config > Interface > FA 0/0, put 192.168.3.2 for the IP and 255.255.255.0 for the subnet mask
+9. To re-name items in the workspace, double click on the existing name and type in the new name
+10. To make sure everything is working correctly, double click on the laptop, go to Desktop > Command Prompt and ping the server.  The first ping request might fail, but the other three should succeed.  Try it again and all 4 ping requests should go through.
+
+When finished with the above lab, the end result should resemble the below image.
+![image](https://user-images.githubusercontent.com/47866734/111044025-161ace80-8414-11eb-927f-bb2304576999.png)
+
 # HAProxy Load Balancer
 HAProxy is a free and open-source software that allows for the creation of a high availability load balancer and proxy server for TCP and HTTP based applications that allows requests to be given to multiple backend servers reached through a single frontend server.  The way that we are going to use HAProxy is to load balance two web servers that were already built, specifically CentOS-1 and CentOS-2.  In order to test this functionality, we need to create a new CentOS Antlet to serve as the frontend for HAProxy, which I called HA-1.  Before getting started with the lab in earnest, there may be some prep work that will need to be done on the Antlets.  This prep work (if not done already) is detailed below and divided into two sections; one for all Antlets and the other for only CentOS-1 and CentOS-2:
 
