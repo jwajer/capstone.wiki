@@ -4,3 +4,17 @@ The second sprint for the Spring 2021 semester was focused on determining whethe
 NET 330 was one of the courses that I had envisioned to test for this Capstone because of its relatively low resource overhead compared to other courses such as SYS 265 or SEC 350.  I took NET 330 in the Spring 2020 semester, in the middle of which my college was forced into remote instruction due to the currently (as of writing this) ongoing COVID-19 pandemic.  The coursework was easy to replicate on my own computer as many of the labs only relied upon Windows and software installed on a Windows machine, such as Cisco Packet Tracer.
 
 I still have access to the NET 330 shell from when I took the course, so I was able leverage that resource in order to replicate labs that students will complete in the course.  After reviewing the material, I decided to take three weeks worth of assignments for Packet Tracer along with the HAProxy Load Balancer Lab, and complete them within the Antsle virtual environment.  The HAProxy Load Balancer Lab was used in replacement of the VyOS lab that is used now, the reasons for which are gone over in some more detail in the Week 6 Reflection.  The documentation for this sprint will be more verbose than that of SYS 320 due to the necessity of going over Packet Tracer and Linux operations in a step by step format as it wouldn't be advisable to provide a Packet Tracer file with no context.
+
+# Creating the Antlets
+Antlet creation has been covered in previous documentation, but I thought it best to go over the topic again here to decrease the amount of page changing that is necessary in replicating my work for the SYS 320 course.  For my test of NET 330, I used one Windows 10 Antlet and three CentOS Linux Antlets.  The process to create Antlets is as follows:
+
+1. Log into the Antsle appliance's antMan GUI
+2. On the home page go to where it says **antlets** and click the green **+Create** button on the right hand side
+![image](https://user-images.githubusercontent.com/47866734/108635352-0596ba00-744d-11eb-9d26-e9609c2e9400.png)
+3. Name the Antlet and select the template (equivalent to ISO) that you want to use.  You can also change the amount of RAM and virtual CPU cores assigned here as well
+![image](https://user-images.githubusercontent.com/47866734/108635407-3b3ba300-744d-11eb-819a-986e9ca384ac.png)
+![image](https://user-images.githubusercontent.com/47866734/108635420-4bec1900-744d-11eb-9d76-43099569252a.png)
+4. Once you're all set, click the green **Create antlet** button at the bottom and the Antlet will be made for you
+
+**NOTE:** Ideally I would assignmore RAM and virtual CPU cores to the Windows Antlet specifically, but the Antsle appliance that has been provided to me only has 4 cores and 16 GB of RAM, limiting the amount of Antlets that can be run on the appliance significantly compared to what is desired for a class
+# Powershell
