@@ -36,7 +36,7 @@ The first lab that I chose to test in the Antsle environment was the first lab t
 10. To make sure everything is working correctly, double click on the laptop, go to Desktop > Command Prompt and ping the server.  The first ping request might fail, but the other three should succeed.  Try it again and all 4 ping requests should go through.
 
 When finished with the above lab, the end result should resemble the below image.
-![image](https://user-images.githubusercontent.com/47866734/111044025-161ace80-8414-11eb-927f-bb2304576999.png)
+![image](https://user-images.githubusercontent.com/47866734/111044042-35b1f700-8414-11eb-882f-fe82d562e3cd.png)
 
 # HAProxy Load Balancer
 HAProxy is a free and open-source software that allows for the creation of a high availability load balancer and proxy server for TCP and HTTP based applications that allows requests to be given to multiple backend servers reached through a single frontend server.  The way that we are going to use HAProxy is to load balance two web servers that were already built, specifically CentOS-1 and CentOS-2.  In order to test this functionality, we need to create a new CentOS Antlet to serve as the frontend for HAProxy, which I called HA-1.  Before getting started with the lab in earnest, there may be some prep work that will need to be done on the Antlets.  This prep work (if not done already) is detailed below and divided into two sections; one for all Antlets and the other for only CentOS-1 and CentOS-2:
