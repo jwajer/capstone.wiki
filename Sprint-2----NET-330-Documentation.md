@@ -19,14 +19,17 @@ Antlet creation has been covered in previous documentation, but I thought it bes
 **NOTE:** Ideally I would assignmore RAM and virtual CPU cores to the Windows Antlet specifically, but the Antsle appliance that has been provided to me only has 4 cores and 16 GB of RAM, limiting the amount of Antlets that can be run on the appliance significantly compared to what is desired for a class.
 
 # HAProxy Load Balancer
-HAProxy is a free and open-source software that allows for the creation of a high availability load balancer and proxy server for TCP and HTTP based applications that allows requests to be given to multiple backend servers reached through a single frontend server.  The way that we are going to use HAProxy is to load balance two web servers that were already built, specifically CentOS-1 and CentOS-2.  In order to test this functionality, we need to create a new CentOS Antlet to serve as the frontend for HAProxy, which I called HA-1.  Before getting started with the lab in earnest, there may be some prep work that will need to be done on the Antlets.  This prep work (if not done already) is detailed below:
+HAProxy is a free and open-source software that allows for the creation of a high availability load balancer and proxy server for TCP and HTTP based applications that allows requests to be given to multiple backend servers reached through a single frontend server.  The way that we are going to use HAProxy is to load balance two web servers that were already built, specifically CentOS-1 and CentOS-2.  In order to test this functionality, we need to create a new CentOS Antlet to serve as the frontend for HAProxy, which I called HA-1.  Before getting started with the lab in earnest, there may be some prep work that will need to be done on the Antlets.  This prep work (if not done already) is detailed below and divided into two sections; one for all Antlets and the other for only CentOS-1 and CentOS-2:
 
+**All Antlets:**
 * yum install nano
 * yum install firewalld
 * systemctl start firewalld
 * systemctl enable firewalld
 * systemctl status firewalld
-* yum install httpd (CentOS-1 and CentOS-2 only)
+
+**Only CentOS-1 and CentOS-2:**
+* yum install httpd
 * firewall-cmd --permanent --add-port=80/tcp
 * firewall-cmd --reload
 * systemctl start httpd
