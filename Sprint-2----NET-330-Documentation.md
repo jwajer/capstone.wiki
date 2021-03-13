@@ -21,7 +21,7 @@ Antlet creation has been covered in previous documentation, but I thought it bes
 # Cisco Packet Tracer
 Cisco Packet Tracer is a visual simulation tool made by Cisco that allows users to create virtual networks to imitate a network without needing the equipment to setup a network.  It simulates the configuration of Cisco routers and switches using a simulated command line interface, and allows users to create entire subnets and networks using the software.  The version of Packet Tracer used for this sprint was 7.2.1, which was provided as a part of the NET 330 course that I was enrolled in.  For this sprint, I chose 3 labs from different points of the semester that utilized Packet Tracer and re-created them in the Antsle environment.
 
-## Packet Tracer Review Lab
+## Packet Tracer Review Lab (Lab 1-2)
 The first lab that I chose to test in the Antsle environment was the first lab that I completed in the course that required the use of Cisco Packet Tracer.  It only had one router, two switches, and two computers, so it wasn't nearly as complex as the labs later in the semester were.  I will walk through the process of completing the lab step by step below:
 1. Open up Cisco Packet Tracer and create a new file
 2. In the lower left-hand corner of the screen, there should be a series of 6 icons beneath the time spent in Packet Tracer.  Click on the first icon (image of router and switch) and drag 1 Cisco 1841 Router and 2 Cisco 2960-24 Switches onto the workspace
