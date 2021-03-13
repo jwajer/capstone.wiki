@@ -58,10 +58,12 @@ After the frontend has been defined, now it's time to move to the #define backen
 
 Save and exit the haproxy.cfg file and restart the haproxy service.  After restarting the service, check the status of haproxy to make sure it's active.  To test if everything's working right, go to the HAProxy IP address, for me it was 10.1.1.20, and reload it once or twice once there.  You should see it switching between CentOS-1 and CentOS-2 when you reload the webpage.  Now that HAProxy is working correctly, it's time to shore up it's logging and make some checks to ensure HAProxy knows when a server is offline.
 
-## HAProxy Logging and Health Checks
+## HAProxy Logging, Health Checks, and Other Configurations
 Logging and health checks are an important way of ensuring that the setup that you just finished working on is working properly, and if it isn't, you'll know about it.  Logging on Linux, at least in our case, is done using the rsyslog service.  So, to make changes to how rsyslog operates, we'll need to edit the /etc/rsyslog.conf file.  Once there, make the following changes:
 * Uncomment lines 15 (**$ModLoad imudp**) and 16 (**$UDPServerRun 514**)
 * Right below those uncommented lines, add the line **$AllowedSender UDP, 127.0.0.1**
 * Go to line 54 (Under the **RULES** section) and change the line to reflect the below example:
   * ***.info;mail.none;authpriv.none;cron.none,local2.none   /var/log/messages**
-* Right below that, add another line that has the text **local2.'*' /var/log/haproxy.log** (not including the '' around the * after local2.
+* Right below that, add another line that has the text **local2.'*' /var/log/haproxy.log** (not including the '' around the * after local2.)
+
+Save and exit the rsyslog.conf file and then restart the rsyslog and HAProxy services.  After that, run the command **tail -f /var/log/haproxy.log" and go to the HAProxy frontend IP address.  If everything was done right, you should see connection information in the log file.
