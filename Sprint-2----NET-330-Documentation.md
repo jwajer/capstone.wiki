@@ -67,3 +67,5 @@ Logging and health checks are an important way of ensuring that the setup that y
 * Right below that, add another line that has the text **local2.'*' /var/log/haproxy.log** (not including the '' around the * after local2.)
 
 Save and exit the rsyslog.conf file and then restart the rsyslog and HAProxy services.  After that, run the command **tail -f /var/log/haproxy.log" and go to the HAProxy frontend IP address.  If everything was done right, you should see connection information in the log file.
+
+Now that logging has been configured, the next step in increasing the usability and functionality of our HAProxy setup is to configure health checks.  Overall, it's simpler to implement than rsyslog logging, but it's no less important.  Edit the haproxy.cfg file and under the backend section, you'll see the server lines that were added earlier.  At the end of each of those lines, right the word **check**, then save and exit the file.
