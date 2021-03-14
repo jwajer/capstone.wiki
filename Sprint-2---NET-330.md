@@ -8,7 +8,7 @@ In the second sprint of the Spring 2021 semester, I implemented and tested work 
 ## Project Plan
 * Milestones and Deliverables
   * [Sprint 2 Milestone](https://github.com/jwajer/capstone/projects/7)
-  * [Sprint 2 Panopto Video]() **Need Champlain login to view**
+  * [Sprint 2 Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=21156a4c-a9d7-4896-a870-aceb0114015c) **Need Champlain login to view**
   * [[Capstone Implementation Weekly Reflections]]
 * Documentation
   * [[Sprint 2  - NET 330 Documentation]]
