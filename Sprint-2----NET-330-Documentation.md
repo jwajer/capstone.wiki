@@ -76,10 +76,8 @@ Static NAT is a bit more straightforward solution of NAT compared to PAT that we
 
 To make sure that the static NAT route has been set properly, go to the Burlington telecom server, open the web browser, and navigate to http://219.93.144.50.  If you see a webpage, then you're all set.
 
-## OSPF with Authentication Lab
-OSPF, or Often Shortest Path First, is a routing protocol for IP networks that uses a link state routing protocol to distribute routing information within a single autonomous system.  OSPF uses an algorithm to determine the shortest path to all known destinations, which is calculated by using the metric of cost.  By default, OSPF isn't secured with any form of authentication, as without it, a bad actor could create false routing tables into an environment with the potential to cause a DoS attack.
-
-OSPF authentication is configured on the router-level to provide a passcode to authenticate OSPF messages.  This is commonly done with either a standard plaintext password or a password that is supplied with MD5 hashing to ensure that the passwords don’t go across the network plaintext.  By default, routers that are using OSPF have null authentication, which means that there is no authentication for OSPF.  Authentication is not required, but if authentication is used, it is necessary for all routers on a network segment to have the same password and authentication method to ensure they can communicate with OSPF.  In order to configure OSPF authentication, an OSPF authentication key needs to be set up on each interface that utilizes OSPF.  Once authentication is configured on a router’s interface, it needs to be turned on.
+## OSPF Lab (Lab 7-1)
+OSPF, or Often Shortest Path First, is a routing protocol for IP networks that uses a link state routing protocol to distribute routing information within a single autonomous system.  OSPF uses an algorithm to determine the shortest path to all known destinations, which is calculated by using the metric of cost.  OSPF can be considered as a successor to RIP (Routing Information Protocol) as unlike RIP, OSPF can go past 15 hops and handle Variable Length Subnet Masks (VLSM).  In addition, OSPF allows for better load balancing than RIP and can allow for logical definition of areas so that routers can be divided into different areas.
 
 ### Network Setup
 Before starting with configuring OSPF, the actual network needs to be configured in Packet Tracer.  To complete this lab, you will need to drag the following into your Packet Tracer workspace:
