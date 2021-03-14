@@ -81,6 +81,44 @@ OSPF, or Often Shortest Path First, is a routing protocol for IP networks that u
 
 OSPF authentication is configured on the router-level to provide a passcode to authenticate OSPF messages.  This is commonly done with either a standard plaintext password or a password that is supplied with MD5 hashing to ensure that the passwords don’t go across the network plaintext.  By default, routers that are using OSPF have null authentication, which means that there is no authentication for OSPF.  Authentication is not required, but if authentication is used, it is necessary for all routers on a network segment to have the same password and authentication method to ensure they can communicate with OSPF.  In order to configure OSPF authentication, an OSPF authentication key needs to be set up on each interface that utilizes OSPF.  Once authentication is configured on a router’s interface, it needs to be turned on.
 
+### Network Setup
+Before starting with configuring OSPF, the actual network needs to be configured in Packet Tracer.  To complete this lab, you will need to drag the following into your Packet Tracer workspace:
+* 4 2911 Routers
+* 2 2960-24TT Switches
+* 2 PCs
+* The routers are connected with Cross-Through cabling, everything else uses Straight-Through cabling
+
+Once everything has been dragged into the workspace, IP addresses will need to be configured.  The below image shows the IP information for each device on the network:
+![image](https://user-images.githubusercontent.com/47866734/111074440-53856780-84b9-11eb-9656-db71bae88215.png)
+
+Once everything has been configured in Packet Tracer and all devices have an IP address, your workspace should resemble the below image:
+![image](https://user-images.githubusercontent.com/47866734/111074435-49636900-84b9-11eb-8cba-b5d2003466af.png)
+
+### Configuring OSPF
+Configuring OSPF on Cisco routers in Packet Tracer is a two step process, but these steps need to be re-done for each router you have in your environment.  I will walk through router-by-router exactly what needs to be typed to configure OSPF properly.  One thing to note is that the commands use the wildcard mask, which is the inverse of the standard subnet mask.  That means that if your subnet mask for a given network is 255.255.255.0, the wildcard mask will be 0.0.0.255.  All commands will start in config mode unless otherwise stated:
+
+**Border Router**
+* router ospf 1
+* network 10.20.1.0 0.0.0.7 area 0
+
+**East Router**
+* router ospf 1
+* network 10.20.1.20 0.0.0.3 area 0
+* network 10.20.20.0 0.0.0.255 area 0
+
+**West Router**
+* router ospf 1
+* network 10.20.1.32 0.0.0.3 area 0
+* network 10.20.40.0 0.0.0.255 area 0
+
+**Data Center Router**
+* rotuer ospf 1
+* network 10.20.1.0 0.0.0.7 area 0
+* network 10.20.1.20 0.0.0.3 area 0
+* network 10.20.1.32 0.0.0.3 area 0
+
+After OSPF has been configured, it might take a minute or two for the configuration to be accepted.  Once it is, you should be able to ping the East PC from the West PC.
+
 # HAProxy Load Balancer
 HAProxy is a free and open-source software that allows for the creation of a high availability load balancer and proxy server for TCP and HTTP based applications that allows requests to be given to multiple backend servers reached through a single frontend server.  The way that we are going to use HAProxy is to load balance two web servers that were already built, specifically CentOS-1 and CentOS-2.  In order to test this functionality, we need to create a new CentOS Antlet to serve as the frontend for HAProxy, which I called HA-1.  Before getting started with the lab in earnest, there may be some prep work that will need to be done on the Antlets.  This prep work (if not done already) is detailed below and divided into two sections; one for all Antlets and the other for only CentOS-1 and CentOS-2:
 
