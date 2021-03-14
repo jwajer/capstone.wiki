@@ -56,6 +56,14 @@ The layout of the lab workspace should resemble the below screenshot:
 The IP address and subnet information for each device can be viewed below:
 ![image](https://user-images.githubusercontent.com/47866734/111051179-23898600-841f-11eb-8d2e-950b7bcc7349.png)
 
+After ensuring that all devices have IP addresses properly assigned, the first step in configuring NAT is to configure PAT for the CC Border Router.  The steps to do so are detailed below, and are all done in the CLI and in Router-Name(config)# mode unless otherwise stated:
+1. Run the command **ip route 0.0.0.0 0.0.0.0 219.93.144.2** on the CC Border Router
+2. Set the FA 0/0 as the inside interface by stepping into the interface in the CLI and running the command **ip nat inside**
+3. Set the FA 0/1 as the inside interface by stepping into the interface in the CLI and running the command **ip nat outside**
+4. Create an address pool called test for 192.168 clients by running the command **ip nat pool test 219.93.144.50 219.93.144.55 netmask 255.0.0.0**
+5. Create an access list to tell the router who can use the IP pool by running the command **acces-list 1 permit 192.168.0.0 0.0.0.255**
+6. Run the command **ip nat inside source list 1 pool test overload**
+
 # HAProxy Load Balancer
 HAProxy is a free and open-source software that allows for the creation of a high availability load balancer and proxy server for TCP and HTTP based applications that allows requests to be given to multiple backend servers reached through a single frontend server.  The way that we are going to use HAProxy is to load balance two web servers that were already built, specifically CentOS-1 and CentOS-2.  In order to test this functionality, we need to create a new CentOS Antlet to serve as the frontend for HAProxy, which I called HA-1.  Before getting started with the lab in earnest, there may be some prep work that will need to be done on the Antlets.  This prep work (if not done already) is detailed below and divided into two sections; one for all Antlets and the other for only CentOS-1 and CentOS-2:
 
