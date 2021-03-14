@@ -87,6 +87,7 @@ Before starting with configuring OSPF, the actual network needs to be configured
 * The routers are connected with Cross-Through cabling, everything else uses Straight-Through cabling
 
 Once everything has been dragged into the workspace, IP addresses will need to be configured.  The below image shows the IP information for each device on the network:
+
 ![image](https://user-images.githubusercontent.com/47866734/111074440-53856780-84b9-11eb-9656-db71bae88215.png)
 
 Once everything has been configured in Packet Tracer and all devices have an IP address, your workspace should resemble the below image:
