@@ -62,8 +62,9 @@ After ensuring that all devices have IP addresses properly assigned, the first s
 2. Set the FA 0/0 as the inside interface by stepping into the interface in the CLI and running the command **ip nat inside**
 3. Set the FA 0/1 as the inside interface by stepping into the interface in the CLI and running the command **ip nat outside**
 4. Create an address pool called test for 192.168 clients by running the command **ip nat pool test 219.93.144.20 219.93.144.50 netmask 255.0.0.0**
-5. Create an access list to tell the router who can use the IP pool by running the command **acces-list 1 permit 192.168.0.0 0.0.0.255**
-6. Run the command **ip nat inside source list 1 pool test overload**
+5. Create an access list to tell the router who can use the IP pool by running the command **acces-list 1 permit 192.168.7.0 0.0.0.255**
+6. Repeat the last step, but this time for Foster by running the command **acces-list 1 permit 192.168.3.0 0.0.0.255**
+7. Run the command **ip nat inside source list 1 pool test overload**
 
 After PAT has been setup properly, you should be able to go to the web browser of any of the lap PCs and browse to the Burlington Telecom Server's IP address.  As PAT has been setup, you will be able to view its contents.
 
