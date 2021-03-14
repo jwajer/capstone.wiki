@@ -68,6 +68,12 @@ After ensuring that all devices have IP addresses properly assigned, the first s
 
 After PAT has been setup properly, you should be able to go to the web browser of any of the lap PCs and browse to the Burlington Telecom Server's IP address.  As PAT has been setup, you will be able to view its contents.
 
+### Configuring Static NAT on the Border Router
+Static NAT is a bit more straightforward solution of NAT compared to PAT that we just implemented.  The goal of static NAT is to "masquerade", or disguise, a desired private IP address to a public IP address.  In our case, we want to allow the Pub Web Server, which has a private of IP of 192.168.7.3, to be reached from the 219.93.144.0 network via the Burlington Telecom Server.  The steps to configure static NAT are detailed below, and are all done in the CLI and in Router-Name(config)# mode unless otherwise stated:
+1. Set the FA 0/0 as the inside interface by stepping into the interface in the CLI and running the command **ip nat inside**
+2. Set the FA 0/1 as the outside interface by stepping into the interface in the CLI and running the command **ip nat outside**
+3. Create the static NAT rule by running the command **ip nat inside source static 192.168.7.3 219.93.144.5**
+
 # HAProxy Load Balancer
 HAProxy is a free and open-source software that allows for the creation of a high availability load balancer and proxy server for TCP and HTTP based applications that allows requests to be given to multiple backend servers reached through a single frontend server.  The way that we are going to use HAProxy is to load balance two web servers that were already built, specifically CentOS-1 and CentOS-2.  In order to test this functionality, we need to create a new CentOS Antlet to serve as the frontend for HAProxy, which I called HA-1.  Before getting started with the lab in earnest, there may be some prep work that will need to be done on the Antlets.  This prep work (if not done already) is detailed below and divided into two sections; one for all Antlets and the other for only CentOS-1 and CentOS-2:
 
