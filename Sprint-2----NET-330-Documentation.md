@@ -29,7 +29,7 @@ The first lab that I chose to test in the Antsle environment was the first lab t
 4. Click on the second icon (image of laptop and server) and drag 1 laptop and 1 server onto the workspace
 5. Click on the lightning bolt icon and select the third cable from the left ("Straight Through") cables and connect the laptop and server to the switches, then the switches to the router.  I used FA 0/0 on the switches for the Router connection and then FA 0/1 on the switches for connections to the individual machines.  On the Router, FA 0/0 was for Foster and FA 0/1 was for Skiff.
 6. Double click on the Router and go under Config, and then to Interface FA 0/0.  For 0/0, use 192.168.1.1 for IP and 255.255.255.0 for the subnet mask.
-7. Repeat the same process for FA 0/1, but change the IP to 192.168.3.1
+7. Repeat Step 6 for FA 0/1, but change the IP to 192.168.3.1
 8. For the server and laptop, double click on them and under Config > Global > Settings, put the gateway address for the router in as the gateway
 9. For the laptop, under Config > Interface > FA 0/0, put 192.168.1.2 for the IP and 255.255.255.0 for the subnet mask
 10. For the server, under Config > Interface > FA 0/0, put 192.168.3.2 for the IP and 255.255.255.0 for the subnet mask
@@ -75,6 +75,11 @@ Static NAT is a bit more straightforward solution of NAT compared to PAT that we
 3. Create the static NAT rule by running the command **ip nat inside source static 192.168.7.3 219.93.144.50**
 
 To make sure that the static NAT route has been set properly, go to the Burlington telecom server, open the web browser, and navigate to http://219.93.144.50.  If you see a webpage, then you're all set.
+
+## OSPF with Authentication Lab
+OSPF, or Often Shortest Path First, is a routing protocol for IP networks that uses a link state routing protocol to distribute routing information within a single autonomous system.  OSPF uses an algorithm to determine the shortest path to all known destinations, which is calculated by using the metric of cost.  By default, OSPF isn't secured with any form of authentication, as without it, a bad actor could create false routing tables into an environment with the potential to cause a DoS attack.
+
+OSPF authentication is configured on the router-level to provide a passcode to authenticate OSPF messages.  This is commonly done with either a standard plaintext password or a password that is supplied with MD5 hashing to ensure that the passwords don’t go across the network plaintext.  By default, routers that are using OSPF have null authentication, which means that there is no authentication for OSPF.  Authentication is not required, but if authentication is used, it is necessary for all routers on a network segment to have the same password and authentication method to ensure they can communicate with OSPF.  In order to configure OSPF authentication, an OSPF authentication key needs to be set up on each interface that utilizes OSPF.  Once authentication is configured on a router’s interface, it needs to be turned on.
 
 # HAProxy Load Balancer
 HAProxy is a free and open-source software that allows for the creation of a high availability load balancer and proxy server for TCP and HTTP based applications that allows requests to be given to multiple backend servers reached through a single frontend server.  The way that we are going to use HAProxy is to load balance two web servers that were already built, specifically CentOS-1 and CentOS-2.  In order to test this functionality, we need to create a new CentOS Antlet to serve as the frontend for HAProxy, which I called HA-1.  Before getting started with the lab in earnest, there may be some prep work that will need to be done on the Antlets.  This prep work (if not done already) is detailed below and divided into two sections; one for all Antlets and the other for only CentOS-1 and CentOS-2:
