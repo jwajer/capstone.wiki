@@ -19,3 +19,15 @@ Antlet creation has been covered in previous documentation, but I thought it bes
 4. Once you're all set, click the green **Create antlet** button at the bottom and the Antlet will be made for you
 
 **NOTE:** Ideally I would assignmore RAM and virtual CPU cores to the Windows Antlet specifically, but the Antsle appliance that has been provided to me only has 4 cores and 16 GB of RAM, limiting the amount of Antlets that can be run on the appliance significantly compared to what is desired for a class
+
+# NMAP Capture Lab (Lab 2-1)
+
+TO BE ADDED
+
+# Metasploit Class Labs (Labs 6-1 and 6-2)
+
+TO BE ADDED
+
+# John the Ripper Lab (Lab 9-1)
+
+TO BE ADDED
