@@ -20,6 +20,25 @@ Antlet creation has been covered in previous documentation, but I thought it bes
 
 **NOTE:** Ideally I would assignmore RAM and virtual CPU cores to the Windows Antlet specifically, but the Antsle appliance that has been provided to me only has 4 cores and 16 GB of RAM, limiting the amount of Antlets that can be run on the appliance significantly compared to what is desired for a class
 
+# Creating VMs in VMWare Workstation 16 Player
+The previous sprints have focused only on the Antsle appliance, and as such, there was previously no need to cover a different virtualization solution.  Due to the issues with Antsle and ISOs that I mentioned in my reflections, as well as earlier in this documentation, it was necessary to pivot to a different virtualization solution.  The solution that I'm using is VMWare Workstation 16 Pro, which offers a 30 day free trial, but is normally a paid solution.  There is a free VM software provided by VMWare called VMWare Workstation 16 Player, but that only allows one active VM window to be open at a time, which is not workable for our needs.  For this sprint, I downloaded the free trial of VMWare Workstation 16 Player, and from there created the VMs that I needed using the steps that are outlined below.
+
+1. Once VMWare Workstation 16 Pro has been installed, you should see a screen that looks like this screenshot: ![image](https://user-images.githubusercontent.com/47866734/113460105-95813980-93e5-11eb-8968-d6f1737f039e.png)
+2. Click the **Create a new Virtual Machine** option and select **Typical**
+3. If you have an ISO like I do, on the Guest Operating System screen of the wizard, select the ISO option and find it in your file explorer.  Once done, you screen should look like this: 
+
+![image](https://user-images.githubusercontent.com/47866734/113460195-d6794e00-93e5-11eb-8ad4-74ef0cacbca1.png)
+
+3. You should be able to leave the Select a Guest OS screen as default
+4. Name the virtual machine and select its location (I saved mine to an external drive to save space)
+5. Select disk size and select whether you want your virtual disk to be one file or multiple (multiple is the default option)
+6. Once done, you will be given a final option to review and then select **Finish**
+7. After the VM has been created, power it on and proceed through the installation process for Kali Linux
+8. Most options can be left as default, but leave the domain name field blank
+9. Wait for the OS to install
+10. Once everything is all done, you'll be able to login to the OS, as shown in the below screenshot:
+![image](https://user-images.githubusercontent.com/47866734/113460825-06c1ec00-93e8-11eb-83b6-86f166109a43.png)
+
 # NMAP Capture Lab (Lab 2-1)
 
 TO BE ADDED
