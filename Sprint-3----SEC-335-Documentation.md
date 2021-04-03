@@ -62,11 +62,13 @@ This lab showcases the first step of a penetration test well by utilizing three 
 ## theHarvester
 The first step of this particular lab is to use theHarvester to gather information about a particular organization by gathering emails, subdomains, hosts, employee names, and other important information from public sources.  This tool is used in the early stages of a penetration test to understand the footprint and scope of the target on an Internet.
 
-To see the different options that theHarvester provides, simply run the command theHarvester in Kali and you should see this screen: ![image](https://user-images.githubusercontent.com/47866734/113488134-24e02880-948a-11eb-870c-34af184e8a85.png)
+To see the different options that theHarvester provides, simply run the command theHarvester in Kali and you should see this screen: 
+![image](https://user-images.githubusercontent.com/47866734/113488134-24e02880-948a-11eb-870c-34af184e8a85.png)
 
 To test theHarvester, I ran a couple of different commands to crawl the Internet looking for information about my chosen domain, champlain.edu, a domain that I am familiar with as it's my college.  The first command I ran was **theHarvester -d champlain.edu -b linkedin**.  The -d switch is for domain and the -b switch is for where you want to search.
 
-After a few seconds, theHarvester was able to pull 305 results of people from Champlain College on LinkedIn.  For privacy and to make sure this documentation isn't too long for its own good, I'm not going to list any names here, but I'll show the top of the output here: ![image](https://user-images.githubusercontent.com/47866734/113488317-5279a180-948b-11eb-89cb-a13058ca2e4b.png)
+After a few seconds, theHarvester was able to pull 305 results of people from Champlain College on LinkedIn.  For privacy and to make sure this documentation isn't too long for its own good, I'm not going to list any names here, but I'll show the top of the output here: 
+![image](https://user-images.githubusercontent.com/47866734/113488317-5279a180-948b-11eb-89cb-a13058ca2e4b.png)
 
 The second theHarvester command that I ran was similar to the first, but the difference being I swapped out -b linkedin for -b google, making the whole command **theHarvester -d champlain.edu -b google**.  The output of that command (with personal information blacked out) is shown below, and shows that theHarvester was able to find 9 emails and 3 hosts:
 
