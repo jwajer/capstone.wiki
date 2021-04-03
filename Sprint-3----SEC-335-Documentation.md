@@ -55,7 +55,29 @@ There may be circumstances that arise where you are provided the virtual machine
 
 Passive recon is the first step of a penetration test, and involves doing searches on an organization or individual in order to find information about them.  This includes both general information such as their headquarters or employees as well as more technical information including domains, IP information, and certificate details.
 
+**NOTE:** Make sure that your Kali VM's network adapter is not set to host only so that it can crawl the Internet
+
 This lab showcases the first step of a penetration test well by utilizing three different tools to show how recon can be performed: theharvester, Metagoofil, and Netcraft.  **[TheHarvester](https://tools.kali.org/information-gathering/theharvester)** is a Kali package used by penetration testers in the early part of the process in order to help determine the footprint of a client on the Internet.  Theharvester is able to gather emails, subdomains, hosts, employee names and information, along with other useful information.  **[Metagoofil](https://tools.kali.org/information-gathering/metagoofil)** is a Kali package that can be installed to extract metadata of public documents relating to a particular organization.  **[Netcraft](https://sitereport.netcraft.com/)** is a very handy site that allows you to see many details about websites from across the Internet.  This includes their Netblock owner, name server information, as well as the technologies that their site is running, both client side and server-side.
+
+## theHarvester
+The first step of this particular lab is to use theHarvester to gather information about a particular organization by gathering emails, subdomains, hosts, employee names, and other important information from public sources.  This tool is used in the early stages of a penetration test to understand the footprint and scope of the target on an Internet.
+
+To see the different options that theHarvester provides, simply run the command theHarvester in Kali and you should see this screen: ![image](https://user-images.githubusercontent.com/47866734/113488134-24e02880-948a-11eb-870c-34af184e8a85.png)
+
+To test theHarvester, I ran a couple of different commands to crawl the Internet looking for information about my chosen domain, champlain.edu, a domain that I am familiar with as it's my college.  The first command I ran was **theHarvester -d champlain.edu -b linkedin**.  The -d switch is for domain and the -b switch is for where you want to search.
+
+After a few seconds, theHarvester was able to pull 305 results of people from Champlain College on LinkedIn.  For privacy and to make sure this documentation isn't too long for its own good, I'm not going to list any names here, but I'll show the top of the output here: ![image](https://user-images.githubusercontent.com/47866734/113488317-5279a180-948b-11eb-89cb-a13058ca2e4b.png)
+
+The second theHarvester command that I ran was similar to the first, but the difference being I swapped out -b linkedin for -b google, making the whole command **theHarvester -d champlain.edu -b google**.  The output of that command (with personal information blacked out) is shown below, and shows that theHarvester was able to find 9 emails and 3 hosts:
+
+![image](https://user-images.githubusercontent.com/47866734/113488410-f19e9900-948b-11eb-940b-4ad71c40fe38.png)
+
+## Netcraft
+
+The second step of this report is to go to sitereport.netcraft.com to run a report on your chosen site or domain to see what it's running.  Unlike theHarvester or Metagoofil, there isn't a command that needs to be run, just type in the website and view the report that's provided.  Once the report has finished, the first section of the champlain.edu report looks like this: ![image](https://user-images.githubusercontent.com/47866734/113488557-e8fa9280-948c-11eb-9dc8-a539b6486730.png)
+
+The full site report for champlain.edu can be viewed **[HERE](https://sitereport.netcraft.com/?url=https%3A%2F%2Fwww.champlain.edu)**
+
 # Metasploit Class Labs (Labs 6-1 and 6-2)
 
 TO BE ADDED
