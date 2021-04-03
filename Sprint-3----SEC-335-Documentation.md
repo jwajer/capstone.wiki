@@ -91,7 +91,7 @@ The command that I ran to test Metagoofil on the champlain.edu domain was **meta
 # Metasploit Class Labs (Labs 6-1 and 6-2)
 [Metasploit](https://www.metasploit.com/) is an exploitation framework that is currently owned by Rapid7.  It is a widely used tool by penetration testers because of its versatility and usefulness.  Metasploit can be used during the exploit phase of a penetration test, but for the purposes of this lab and sprint, it is being used to facilitate the Probe segment of a penetration test.  Probe, or also known as Vulnerability Scanning, which is the process of locating and identifying weaknesses in software and services of a particular target that can be exploited during the third and final phase of the penetration test.
 
-## Metasploit Setup and General Operations
+## Metasploit - Setup and General Operations
 At this point, you will need to change the network adapters of your VMs to be **Host-only**.  This can be done by right-clicking on the VM name under My Computer in VMWare Workstation, and select **Settings**.  Once there, go to Network Adapter, where you'll see a screen like the one below, from which select **Host-only**.
 
 ![image](https://user-images.githubusercontent.com/47866734/113489151-84d9cd80-9490-11eb-90a8-85949e945934.png)
@@ -109,7 +109,16 @@ After setting up the workspace, the first actual step to perform in Metasploit i
 
 ![image](https://user-images.githubusercontent.com/47866734/113490475-2b759c80-9498-11eb-81ed-caba12900383.png)
 
+Confirming whether the scan's results have been saved to the Metasploit database can be done with two simple commands **hosts** and **services TARGET-IP**.  The results of those commands are shown below:
 
+![image](https://user-images.githubusercontent.com/47866734/113490572-eef67080-9498-11eb-9361-3d6c1b4594b6.png)
+
+## Metasploit - MySQL
+Lab 6-1 covered using an auxiliary scanner provided by Metasploit to discover MySQL logins on the target VM.  Modules are what Metasploit uses to run exploits or scans on other systems.  The lab specifically requests an auxiliary module (as opposed to evasion, exploit, or post modules), and this will need to be searched for.  To search in Metasploit, the syntax is as follows: **search type:auxiliary mysql**, which displays 14 different modules that we can use:
+
+![image](https://user-images.githubusercontent.com/47866734/113490689-b1461780-9499-11eb-81a3-04f576fd1e59.png)
+
+The module that we're looking for is auxiliary/scanner/mysql/mysql_login, which can be selected either by typing **use 10** or **use auxiliary/scanner/mysql/mysql_login**.  Once the module has been loaded, running the command **show options** displays all of the different options you can set for the module.  Not all of them are mandatory, and Metasploit will tell you which settings are required.  To set an option's value, type in **set option_name setting**.  For example, if you wanted to set the RHOSTS (remote hosts) option to the address of your target VM, you would type **set RHOSTS 192.168.40.129**.  You can run **show options** again to confirm that your setting were applied.  When you're ready to run the module, you can do so by either typing **exploit** or **run**
 
 # John the Ripper Lab (Lab 9-1)
 Exploitation is the third and final phase of a penetration test, where you use the information gathered during the previous two phases to get entry into a target network or system.  To demonstrate this concept, I will be completing and walking through a lab that focuses on password cracking using the tool known as John the Ripper.  [John the Ripper](https://www.openwall.com/john/doc/EXAMPLES.shtml) is not a distant relative of Jack the Ripper, but is actually an open source password cracking tool that can be used in Linux.  Through the /etc/passwd and /etc/shadow files, John the Ripper is able to create a separate file to crack passwords with.  For this lab, I used a Target VM known as Target1 that was provided by my professor and all VMs have to have their network adapters set to **HOST ONLY**.  Your results may be different if you try this in a different environment, but the process will nonetheless be the same.  In order to run John the Ripper on Kali Linux, please follow the below steps: 
