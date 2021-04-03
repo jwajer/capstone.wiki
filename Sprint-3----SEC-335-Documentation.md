@@ -45,7 +45,8 @@ There may be circumstances that arise where you are provided the virtual machine
 1. Get the VM files onto a drive that you have full control of (I use an external drive for this)
 2. Go to the Home screen of VMWare and select the middle option from the screenshot below, which is **Open a Virtual Machine** ![image](https://user-images.githubusercontent.com/47866734/113460105-95813980-93e5-11eb-8968-d6f1737f039e.png)
 3. Navigate to the location of the VM files in your file explorer and double click on the VMWare virtual machine configuration file
-4. You may have a screen that asks you to "take ownership" over the virtual machine.  If the machine is on a drive that you fully control, select **Take Ownership** ![image](https://user-images.githubusercontent.com/47866734/113484369-f5272580-9475-11eb-94c2-5d67393cf870.png)
+4. You may have a screen that asks you to "take ownership" over the virtual machine.  If the machine is on a drive that you fully control, select **Take Ownership** 
+![image](https://user-images.githubusercontent.com/47866734/113484369-f5272580-9475-11eb-94c2-5d67393cf870.png)
 5. Power on the virtual machine and get ready to work
 
 # NMAP Capture Lab (Lab 2-1)
