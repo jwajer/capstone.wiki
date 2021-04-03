@@ -89,13 +89,29 @@ The command that I ran to test Metagoofil on the champlain.edu domain was **meta
 ![image](https://user-images.githubusercontent.com/47866734/113488830-84d8ce00-948e-11eb-9494-3fcd70c7b781.png)
 
 # Metasploit Class Labs (Labs 6-1 and 6-2)
+[Metasploit](https://www.metasploit.com/) is an exploitation framework that is currently owned by Rapid7.  It is a widely used tool by penetration testers because of its versatility and usefulness.  Metasploit can be used during the exploit phase of a penetration test, but for the purposes of this lab and sprint, it is being used to facilitate the Probe segment of a penetration test.  Probe, or also known as Vulnerability Scanning, which is the process of locating and identifying weaknesses in software and services of a particular target that can be exploited during the third and final phase of the penetration test.
 
+## Metasploit Setup and General Operations
 At this point, you will need to change the network adapters of your VMs to be **Host-only**.  This can be done by right-clicking on the VM name under My Computer in VMWare Workstation, and select **Settings**.  Once there, go to Network Adapter, where you'll see a screen like the one below, from which select **Host-only**.
 
 ![image](https://user-images.githubusercontent.com/47866734/113489151-84d9cd80-9490-11eb-90a8-85949e945934.png)
 
-# John the Ripper Lab (Lab 9-1)
+Before actually running Metasploit, there are a few prerequisite steps that need to be done first, which are laid out below:
+1. Initialize the Postgres database by running the command **sudo systemctl start postgresql**
+2. Initialize the msf database by running the command **sudo msfdb init**
+3. To open up the Metasploit console, run the command **msfconsole**
 
+Once the Metasploit console has been initialized, you will be greeted by some charming ASCII art as well as some basic information about Metasploit, including the version number and how many different modules there are to choose from.  It's recommended to setup a workspace to keep your work organized, which can be done by running the command **workspace -a WORKSPACE-NAME**.  I named my workspace sprint3 as this is the third sprint of my Capstone.  If you run the workspace command without any additional modifiers, it will tell you what workspace you're in, which can be seen in the screenshot below:
+
+![image](https://user-images.githubusercontent.com/47866734/113490382-7c38c580-9497-11eb-90f7-76fce8ae6636.png)
+
+After setting up the workspace, the first actual step to perform in Metasploit is to run a db_nmap scan to determine what services are running on the Target VM.  To do this, run the command **db_nmap -v -sV IP-HERE**, in my case the IP I used was 192.168.40.129.  The -v option prints out the version number of the service and -sV probes open ports to determine service and version information.  After a minute or two, the Nmap scan will have finished, and you are able to view the results.  The results of the db_nmap scan that I performed on the Target VM are shown below:
+
+![image](https://user-images.githubusercontent.com/47866734/113490475-2b759c80-9498-11eb-81ed-caba12900383.png)
+
+
+
+# John the Ripper Lab (Lab 9-1)
 Exploitation is the third and final phase of a penetration test, where you use the information gathered during the previous two phases to get entry into a target network or system.  To demonstrate this concept, I will be completing and walking through a lab that focuses on password cracking using the tool known as John the Ripper.  [John the Ripper](https://www.openwall.com/john/doc/EXAMPLES.shtml) is not a distant relative of Jack the Ripper, but is actually an open source password cracking tool that can be used in Linux.  Through the /etc/passwd and /etc/shadow files, John the Ripper is able to create a separate file to crack passwords with.  For this lab, I used a Target VM known as Target1 that was provided by my professor and all VMs have to have their network adapters set to **HOST ONLY**.  Your results may be different if you try this in a different environment, but the process will nonetheless be the same.  In order to run John the Ripper on Kali Linux, please follow the below steps: 
 
 1. Scp the /etc/passwd and /etc/shadow files from the target machine onto the Kali machine
