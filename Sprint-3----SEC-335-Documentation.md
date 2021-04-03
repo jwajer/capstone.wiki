@@ -139,6 +139,23 @@ Once the module has run, it will tell you if you were successful, but there's on
 
 ![image](https://user-images.githubusercontent.com/47866734/113491507-354ece00-949f-11eb-91ce-5bf2b9d96599.png)
 
+## Metasploit - Samba
+Lab 6-2 covered using an auxiliary scanner provided by Metasploit to discover Samba exploits on the target VM.  Samba is a Windows interoperability suite for Linux and Unix that allows the integration of Linux/Unix servers and desktop into AD environments.  It's main purpose is to provide file and print services for Windows clients, but as mentioned earlier, can be run on Linux.  Samba runs on ports 139 and 445, which were two of the open ports found through the Nmap scan that was run earlier.  Set the RHOSTS value to your target VM's IP address and then run the module, which will provide output similar to the below screenshot:
+
+![image](https://user-images.githubusercontent.com/47866734/113493257-c4fa7980-94ab-11eb-861b-9af5ce28a125.png)
+
+In this instance, the target VM is running Samba version 3.0.20, which after doing some research it can be determined is a vulnerable version corresponding to CVE 2007-2447.  You can search for CVEs in Metasploit by typing in **search CVE:2007-2447**, which will only show one corresponding option, the usermap script shown below:
+
+![image](https://user-images.githubusercontent.com/47866734/113493315-36d2c300-94ac-11eb-8b25-b5303398b1b8.png)
+
+A few of the options need to be changed, mainly setting RHOSTS to your target VM, LHOST to your Kali's IP address rather than the local loopback address of 127.0.0.1 and RPORT to 445 instead of the default 139.  At the end, your options should resemble what's shown below:
+
+![image](https://user-images.githubusercontent.com/47866734/113493416-1e16dd00-94ad-11eb-9d09-36ffd9466e5e.png)
+
+Once those changes have been made, open up Wireshark on your VM and be ready to capture traffic.  Once Wireshark has been opened and traffic has begun being captured, run the exploit and you should have a root shell on the target.
+
+The first step in the process is to determine what version of SMB is running on the target VM, which can be done through the auxiliary/scanner/smb/smb_version module.  You can search for it by typing **search type:auxiliary smb**, where it will be numbered 58 on the list of modules.  Type **use 58** or **use auxiliary/scanner/smb/smb_version** to switch modules.
+
 # John the Ripper Lab (Lab 9-1)
 Exploitation is the third and final phase of a penetration test, where you use the information gathered during the previous two phases to get entry into a target network or system.  To demonstrate this concept, I will be completing and walking through a lab that focuses on password cracking using the tool known as John the Ripper.  [John the Ripper](https://www.openwall.com/john/doc/EXAMPLES.shtml) is not a distant relative of Jack the Ripper, but is actually an open source password cracking tool that can be used in Linux.  Through the /etc/passwd and /etc/shadow files, John the Ripper is able to create a separate file to crack passwords with.  For this lab, I used a Target VM known as Target1 that was provided by my professor and all VMs have to have their network adapters set to **HOST ONLY**.  Your results may be different if you try this in a different environment, but the process will nonetheless be the same.  In order to run John the Ripper on Kali Linux, please follow the below steps: 
 
@@ -150,4 +167,6 @@ Exploitation is the third and final phase of a penetration test, where you use t
 6. As root, execute: **unshadow passwd shadow > mypasswd** (directories are dependent on file location)
 7. Run the command **john mypasswd**
 
-The command **john mypasswd** can take forever to run if you let it, but the best approach is to simply let it run for a couple of minutes and then stop it early, as if you don't, it might not find anything else useful.
+The command **john mypasswd** can take forever to run if you let it, but the best approach is to simply let it run for a couple of minutes and then stop it early, as if you don't, it might not find anything else useful.  Once John the Ripper has finished, or faced early termination, the output will look similar to this:
+
+![image](https://user-images.githubusercontent.com/47866734/113493119-b19ade80-94aa-11eb-9f38-a25b4b8dd7ee.png)
