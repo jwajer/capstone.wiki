@@ -51,7 +51,7 @@ There may be circumstances that arise where you are provided the virtual machine
 
 5. Power on the virtual machine and get ready to work
 
-# NMAP Capture Lab (Lab 2-1)
+# Passive Recon Tools Lab (Lab 1-3)
 
 TO BE ADDED
 
