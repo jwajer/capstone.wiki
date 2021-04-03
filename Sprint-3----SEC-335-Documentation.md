@@ -53,8 +53,9 @@ There may be circumstances that arise where you are provided the virtual machine
 
 # Passive Recon Tools Lab (Lab 1-3)
 
-TO BE ADDED
+Passive recon is the first step of a penetration test, and involves doing searches on an organization or individual in order to find information about them.  This includes both general information such as their headquarters or employees as well as more technical information including domains, IP information, and certificate details.
 
+This lab showcases the first step of a penetration test well by utilizing three different tools to show how recon can be performed: theharvester, Metagoofil, and Netcraft.  **[TheHarvester](https://tools.kali.org/information-gathering/theharvester)** is a Kali package used by penetration testers in the early part of the process in order to help determine the footprint of a client on the Internet.  Theharvester is able to gather emails, subdomains, hosts, employee names and information, along with other useful information.  **[Metagoofil](https://tools.kali.org/information-gathering/metagoofil)** is a Kali package that can be installed to extract metadata of public documents relating to a particular organization.  **[Netcraft](https://sitereport.netcraft.com/)** is a very handy site that allows you to see many details about websites from across the Internet.  This includes their Netblock owner, name server information, as well as the technologies that their site is running, both client side and server-side.
 # Metasploit Class Labs (Labs 6-1 and 6-2)
 
 TO BE ADDED
