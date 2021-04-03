@@ -96,11 +96,14 @@ At this point, you will need to change the network adapters of your VMs to be **
 
 # John the Ripper Lab (Lab 9-1)
 
-[John the Ripper](https://www.openwall.com/john/doc/EXAMPLES.shtml) is not a distant relative of Jack the Ripper, but is actually an open source password cracking tool that can be used in Linux.  Through the /etc/passwd and /etc/shadow files, John the Ripper is able to create a separate file to crack passwords with.  For this lab, I used a Target VM known as Target1 that was provided by my professor and all VMs have to have their network adapters set to **HOST ONLY**.  Your results may be different if you try this in a different environment, but the process will nonetheless be the same.  In order to run John the Ripper on Kali Linux, please follow the below steps: 
+Exploitation is the third and final phase of a penetration test, where you use the information gathered during the previous two phases to get entry into a target network or system.  To demonstrate this concept, I will be completing and walking through a lab that focuses on password cracking using the tool known as John the Ripper.  [John the Ripper](https://www.openwall.com/john/doc/EXAMPLES.shtml) is not a distant relative of Jack the Ripper, but is actually an open source password cracking tool that can be used in Linux.  Through the /etc/passwd and /etc/shadow files, John the Ripper is able to create a separate file to crack passwords with.  For this lab, I used a Target VM known as Target1 that was provided by my professor and all VMs have to have their network adapters set to **HOST ONLY**.  Your results may be different if you try this in a different environment, but the process will nonetheless be the same.  In order to run John the Ripper on Kali Linux, please follow the below steps: 
 
 1. Scp the /etc/passwd and /etc/shadow files from the target machine onto the Kali machine
 2. If scp is not working, change the network adapter on your NAT for a moment and run the commands **sudo apt-get install ssh** and **sudo service start ssh**
-3. Navigate to the directory you moved the /etc/passwd and /etc/shadow files to and elevate to root
-4. As root, execute: **umask 077**
-5. As root, execute: **unshadow /etc/passwd /etc/shadow > mypasswd** (directories are dependent on file location)
-6. Run the command **john mypasswd**
+3. Move the /etc/passwd and /etc/shadow files to a new directory, I created a new directory under /home/kali called John-Ripper
+4. Navigate to the directory you moved the /etc/passwd and /etc/shadow files to and elevate to root
+5. As root, execute: **umask 077**
+6. As root, execute: **unshadow passwd shadow > mypasswd** (directories are dependent on file location)
+7. Run the command **john mypasswd**
+
+The command **john mypasswd** can take forever to run if you let it, but the best approach is to simply let it run for a couple of minutes and then stop it early, as if you don't, it might not find anything else useful.
