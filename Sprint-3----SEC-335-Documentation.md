@@ -36,8 +36,17 @@ The previous sprints have focused only on the Antsle appliance, and as such, the
 7. After the VM has been created, power it on and proceed through the installation process for Kali Linux
 8. Most options can be left as default, but leave the domain name field blank
 9. Wait for the OS to install
-10. Once everything is all done, you'll be able to login to the OS, as shown in the below screenshot:
+10. Go to the Virtual Machine you created and select the **Power on this virtual machine** option
+11. Once everything is all done, you'll be able to login to the OS, as shown in the below screenshot:
 ![image](https://user-images.githubusercontent.com/47866734/113460825-06c1ec00-93e8-11eb-83b6-86f166109a43.png)
+
+# Opening a Previously Created VM File
+There may be circumstances that arise where you are provided the virtual machine pre-configured and ready to go, but not yet in your VMWare environment.  How to start up these types of VMs is shown below:
+1. Get the VM files onto a drive that you have full control of (I use an external drive for this)
+2. Go to the Home screen of VMWare and select the middle option from the screenshot below, which is **Open a Virtual Machine** ![image](https://user-images.githubusercontent.com/47866734/113460105-95813980-93e5-11eb-8968-d6f1737f039e.png)
+3. Navigate to the location of the VM files in your file explorer and double click on the VMWare virtual machine configuration file
+4. You may have a screen that asks you to "take ownership" over the virtual machine.  If the machine is on a drive that you fully control, select **Take Ownership** ![image](https://user-images.githubusercontent.com/47866734/113484369-f5272580-9475-11eb-94c2-5d67393cf870.png)
+5. Power on the virtual machine and get ready to work
 
 # NMAP Capture Lab (Lab 2-1)
 
