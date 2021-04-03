@@ -90,8 +90,17 @@ The command that I ran to test Metagoofil on the champlain.edu domain was **meta
 
 # Metasploit Class Labs (Labs 6-1 and 6-2)
 
-TO BE ADDED
+At this point, you will need to change the network adapters of your VMs to be **Host-only**.  This can be done by right-clicking on the VM name under My Computer in VMWare Workstation, and select **Settings**.  Once there, go to Network Adapter, where you'll see a screen like the one below, from which select **Host-only**.
+
+![image](https://user-images.githubusercontent.com/47866734/113489151-84d9cd80-9490-11eb-90a8-85949e945934.png)
 
 # John the Ripper Lab (Lab 9-1)
 
-TO BE ADDED
+[John the Ripper](https://www.openwall.com/john/doc/EXAMPLES.shtml) is not a distant relative of Jack the Ripper, but is actually an open source password cracking tool that can be used in Linux.  Through the /etc/passwd and /etc/shadow files, John the Ripper is able to create a separate file to crack passwords with.  For this lab, I used a Target VM known as Target1 that was provided by my professor and all VMs have to have their network adapters set to **HOST ONLY**.  Your results may be different if you try this in a different environment, but the process will nonetheless be the same.  In order to run John the Ripper on Kali Linux, please follow the below steps: 
+
+1. Scp the /etc/passwd and /etc/shadow files from the target machine onto the Kali machine
+2. If scp is not working, change the network adapter on your NAT for a moment and run the commands **sudo apt-get install ssh** and **sudo service start ssh**
+3. Navigate to the directory you moved the /etc/passwd and /etc/shadow files to and elevate to root
+4. As root, execute: **umask 077**
+5. As root, execute: **unshadow /etc/passwd /etc/shadow > mypasswd** (directories are dependent on file location)
+6. Run the command **john mypasswd**
