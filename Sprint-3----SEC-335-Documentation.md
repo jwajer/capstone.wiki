@@ -48,6 +48,7 @@ There may be circumstances that arise where you are provided the virtual machine
 4. You may have a screen that asks you to "take ownership" over the virtual machine.  If the machine is on a drive that you fully control, select **Take Ownership** 
 
 ![image](https://user-images.githubusercontent.com/47866734/113484369-f5272580-9475-11eb-94c2-5d67393cf870.png)
+
 5. Power on the virtual machine and get ready to work
 
 # NMAP Capture Lab (Lab 2-1)
