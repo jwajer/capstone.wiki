@@ -164,6 +164,8 @@ To determine if this vulnerability can be exploited, we need to do a little bit 
 
 Once the options have been all set, the module is now ready to be run.  Type in run, and a reverse TCP handler should have been created on your host machine that opens a command shell session between your Kali VM and the exploited target VM.  This shell, similar to the shell created in Lab 6-1, provides root access onto the system.
 
+![image](https://user-images.githubusercontent.com/47866734/113512198-7d1e3580-9531-11eb-864b-2b18345e7096.png)
+
 # John the Ripper Lab (Lab 9-1)
 Exploitation is the third and final phase of a penetration test, where you use the information gathered during the previous two phases to get entry into a target network or system.  To demonstrate this concept, I will be completing and walking through a lab that focuses on password cracking using the tool known as John the Ripper.  [John the Ripper](https://www.openwall.com/john/doc/EXAMPLES.shtml) is not a distant relative of Jack the Ripper, but is actually an open source password cracking tool that can be used in Linux.  Through the /etc/passwd and /etc/shadow files, John the Ripper is able to create a separate file to crack passwords with.  For this lab, I used a Target VM known as Target1 that was provided by my professor and all VMs have to have their network adapters set to **HOST ONLY**.  Your results may be different if you try this in a different environment, but the process will nonetheless be the same.  In order to run John the Ripper on Kali Linux, please follow the below steps: 
 
