@@ -8,7 +8,7 @@ In the third sprint of the Spring 2021 semester, I implemented and tested work t
 ## Project Plan
 * Milestones and Deliverables
   * [Sprint 3 Milestone](https://github.com/jwajer/capstone/projects/8)
-  * [Sprint 3 Panopto Video]() **Need Champlain login to view**
+  * [Sprint 3 Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=1110cbb8-aa75-4b8c-a494-ad0000f6487d) **Need Champlain login to view**
   * [[Capstone Implementation Weekly Reflections]]
 * Documentation
   * [[Sprint 3  - SEC 335 Documentation]]
