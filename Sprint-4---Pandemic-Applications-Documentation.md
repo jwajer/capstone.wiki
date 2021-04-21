@@ -8,7 +8,7 @@ This is because the antMan web GUI shouldn't be accessed by students due to the 
 
 # Accessing Antlets
 
-## Access Antlets using antMan
+## Access Antlets Using antMan
 The traditional way that I have been accessing Antlets throughout the entire Capstone project thus far has been utilizing the antMan GUI.  antMan is the GUI front-end of the Antsle appliance, which shows system utilization, IP address, and the Antlets that you've created.  The below screenshot showcases what the antMan GUI's homepage looks like.
 
 <img width="942" alt="antMan New GUI" src="https://user-images.githubusercontent.com/47866734/99587611-4ea32200-29b7-11eb-8d02-06ffefacac9d.PNG">
@@ -16,3 +16,16 @@ The traditional way that I have been accessing Antlets throughout the entire Cap
 You can access the Antlets by clicking the **Console** button to the right of the Antlet name, which will provide a separate web window for you to access your Antlets, with the port being used starting at 6900, and then incrementing by 1 for each additional Antlet selected.
 
 ![image](https://user-images.githubusercontent.com/47866734/96386007-a9055480-1165-11eb-8fb2-069ec67b2efb.png)
+
+## Accessing Antlets Not Using antMan
+The start of this final sprint is to ensure that we are able to access Antlets without needing to go to the antMan GUI first.  In order to set this up, some work will need to be done within the antMan GUI itself by whoever is the administrator of the Antsle appliance.  The first method that we will discuss is port forwarding Antlets.  By default, the Antsle appliance creates port forwarding rules for Antlets, while also providing the option to create your own port forwarding rules.  Antsle creates port forwarding rules to forward the ports for SSH (22) and RDP (3389) for several Antlets, although you may need to create new rules for yourself.  The screenshot below showcases the Port Forwarding tab of antMan, which can be accessed from the home page by selecting **Port Forwarding** on the left hand side.
+
+![image](https://user-images.githubusercontent.com/47866734/115605535-a3bdc980-a2b0-11eb-95f8-a37dfadbf877.png)
+
+By selecting the **Create** option in the upper right hand corner of the screen, you will be given the option to create a new port forwarding rule using the menu screen shown below.  For port forwarding, the destination port is the port you want to want to access and the source port is the port that you will be using to access the destination port.
+
+![image](https://user-images.githubusercontent.com/47866734/115605596-b46e3f80-a2b0-11eb-8200-5e4b9e08b1c0.png)
+
+Once the new rule has been created and enabled, you can test it out.  In the below screenshot, I used the port forwarded port of 22020 to access the Antlet known as HA-1 using SSH, which uses port 22 by default.
+
+![image](https://user-images.githubusercontent.com/47866734/115606015-30688780-a2b1-11eb-88a0-5ad81f4ddfa0.png)
