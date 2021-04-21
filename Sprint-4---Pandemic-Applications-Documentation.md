@@ -1,1 +1,7 @@
-**TO BE ADDED**
+# Sprint 4 - Pandemic Applications
+
+The fourth and final sprint of the semester is a bit different from the previous three sprints of the Spring 2021 semester because it doesn't focus on a specific course to implement in a virtual environment.  Rather, this sprint focuses on something that I refer to as "Pandemic Applications", which is what I use to refer to remote connection methods to the Antsle appliance.
+
+As a direct result of the ongoing COVID-19 pandemic, millions of students around the world have gone through a rapid transition to remote instruction rather than working in the classroom.  This means that on-campus labs and other resources that students relied upon to complete work are not accessible with the same degree of regularity or ease of use that they were prior to the pandemic.  Currently, the only method of accessing Antlets that I've showcased is first go to the myantsle.local antMan web GUI and open a console directly from there.  For this sprint, we are not going to be accessing Antlets via that method because that's not how students would be accessing Antlets in a classroom environment.
+
+This is because the antMan web GUI shouldn't be accessed by students due to the ability to create and delete Antlets at will.  For this sprint, we will be implementing two methods to connect to Antlets from inside the LAN that the Antsle appliance exists on, as well as two methods to access Antlets from outside the LAN that the Antsle appliance exists on.  From within the LAN, we will be discussing how to create port forwarding rules for Linux Antlets as well as how to create a virtual NIC to give Antlets an IP address on your local network, in addition to the IP address on the local Antsle subnet.
