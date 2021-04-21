@@ -6,9 +6,7 @@ As a direct result of the ongoing COVID-19 pandemic, millions of students around
 
 This is because the antMan web GUI shouldn't be accessed by students due to the ability to create and delete Antlets at will.  For this sprint, we will be implementing two methods to connect to Antlets from inside the LAN that the Antsle appliance exists on, as well as two methods to access Antlets from outside the LAN that the Antsle appliance exists on.  From within the LAN, we will be discussing how to create port forwarding rules for Linux Antlets as well as how to create a virtual NIC to give Antlets an IP address on your local network, in addition to the IP address on the local Antsle subnet.
 
-# Accessing Antlets
-
-## Access Antlets Using antMan
+# Access Antlets Using antMan
 The traditional way that I have been accessing Antlets throughout the entire Capstone project thus far has been utilizing the antMan GUI.  antMan is the GUI front-end of the Antsle appliance, which shows system utilization, IP address, and the Antlets that you've created.  The below screenshot showcases what the antMan GUI's homepage looks like.
 
 <img width="942" alt="antMan New GUI" src="https://user-images.githubusercontent.com/47866734/99587611-4ea32200-29b7-11eb-8d02-06ffefacac9d.PNG">
@@ -17,7 +15,9 @@ You can access the Antlets by clicking the **Console** button to the right of th
 
 ![image](https://user-images.githubusercontent.com/47866734/96386007-a9055480-1165-11eb-8fb2-069ec67b2efb.png)
 
-## Accessing Antlets Not Using antMan
+# Accessing Antlets Not Using antMan
+
+## Port Forwarding
 The start of this final sprint is to ensure that we are able to access Antlets without needing to go to the antMan GUI first.  In order to set this up, some work will need to be done within the antMan GUI itself by whoever is the administrator of the Antsle appliance.  The first method that we will discuss is port forwarding Antlets.  By default, the Antsle appliance creates port forwarding rules for Antlets, while also providing the option to create your own port forwarding rules.  Antsle creates port forwarding rules to forward the ports for SSH (22) and RDP (3389) for several Antlets, although you may need to create new rules for yourself.  The screenshot below showcases the Port Forwarding tab of antMan, which can be accessed from the home page by selecting **Port Forwarding** on the left hand side.
 
 ![image](https://user-images.githubusercontent.com/47866734/115605535-a3bdc980-a2b0-11eb-95f8-a37dfadbf877.png)
@@ -29,3 +29,37 @@ By selecting the **Create** option in the upper right hand corner of the screen,
 Once the new rule has been created and enabled, you can test it out.  In the below screenshot, I used the port forwarded port of 22020 to access the Antlet known as HA-1 using SSH, which uses port 22 by default.
 
 ![image](https://user-images.githubusercontent.com/47866734/115606015-30688780-a2b1-11eb-88a0-5ad81f4ddfa0.png)
+
+## Virtual NIC
+I wasn't able to get the port forwarding rules working for port 3389.  After investigating and attempting to fix the issue, I stumbled across another method of remote access on the same LAN for accessing Antlets, both Linux and Windows Linux.  This method was to create a virtual NIC on the Antlet, which would give the Antlet an IP address on my local LAN, meaning it could be pinged and accessed outside of the antMan GUI.  Setting this up for either Windows or Linux is fairly straightforward, and it only requires a few steps to configure within antMan itself, although Windows will require a few additional configuration steps.
+
+To setup the virtual NIC, click on one of the Antlet names in the antMan GUI, which will bring you to the **General** tab of the Antlet settings.  Once there, select the **Virtual Network** tab, where you should see a screen like the one in the below screenshot.
+
+![image](https://user-images.githubusercontent.com/47866734/115607559-1e87e400-a2b3-11eb-843b-2ce572121566.png)
+
+By default, each Antlet only has one virtual NIC, but we can go ahead and create a second one by clicking the **+ Virtual NIC** button in the upper right hand corner.  The interface should be left as default (br0), but the Model will depend on whether you are using a Windows or Linux Antlet.  For Windows, the Model should be e1000, and for Linux, I used VirtIO.  Once the Virtual NIC has been created, the same page in antMan will show that the Antlet now has 2 Virtual NICs once the Antlet has been powered on.
+
+![image](https://user-images.githubusercontent.com/47866734/115607885-8807f280-a2b3-11eb-83a0-5d8978e8c6a3.png)
+
+Once this has been done, you are all set to be able to access a Linux Antlet with a Virtual NIC using SSH and a local IP address, as shown in the screenshot below.
+
+![image](https://user-images.githubusercontent.com/47866734/115611121-b38cdc00-a2b7-11eb-8176-5cc49bbeb5ff.png)
+
+### Some Extra Steps for Windows
+Now it comes to Windows, which requires a couple of additional steps to ensure that RDP is allowed for your user(s).  To do this, you first need to login to the Windows Antlet that you want to allow RDP into.  Once there, open up the Control Panel and go to System and Security > System.  Once there, select on the **Remote settings** option highlighted in the below screenshot.
+
+![image](https://user-images.githubusercontent.com/47866734/115611961-bfc56900-a2b8-11eb-8b39-94ef8360cad0.png)
+
+Once there, you should see the screen showed in the below screenshot.
+
+![image](https://user-images.githubusercontent.com/47866734/115612064-da97dd80-a2b8-11eb-9b7d-433afda1ec87.png)
+
+To allow RDP, change the settings so it resembles the above screenshot and click the **Select Users...** button.  This will bring you to the below screen, where you can press the **Add...** button to add a user to the RDP Users group in a similar way you would add a user to an AD group.
+
+![image](https://user-images.githubusercontent.com/47866734/115612213-031fd780-a2b9-11eb-9fce-222c700f467a.png)
+
+Once that has been configured, you should be all set to RDP into the Windows Antlet using its new local IP address as shown below.
+
+![image](https://user-images.githubusercontent.com/47866734/115612312-1d59b580-a2b9-11eb-8f5c-9bdaa2c80a43.png)
+
+
