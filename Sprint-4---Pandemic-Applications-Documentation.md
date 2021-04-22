@@ -15,7 +15,7 @@ You can access the Antlets by clicking the **Console** button to the right of th
 
 ![image](https://user-images.githubusercontent.com/47866734/96386007-a9055480-1165-11eb-8fb2-069ec67b2efb.png)
 
-# Accessing Antlets Not Using antMan
+# Accessing Antlets Not Using antMan on LAN
 
 ## Port Forwarding
 The start of this final sprint is to ensure that we are able to access Antlets without needing to go to the antMan GUI first.  In order to set this up, some work will need to be done within the antMan GUI itself by whoever is the administrator of the Antsle appliance.  The first method that we will discuss is port forwarding Antlets.  By default, the Antsle appliance creates port forwarding rules for Antlets, while also providing the option to create your own port forwarding rules.  Antsle creates port forwarding rules to forward the ports for SSH (22) and RDP (3389) for several Antlets, although you may need to create new rules for yourself.  The screenshot below showcases the Port Forwarding tab of antMan, which can be accessed from the home page by selecting **Port Forwarding** on the left hand side.
@@ -63,3 +63,12 @@ Once that has been configured, you should be all set to RDP into the Windows Ant
 ![image](https://user-images.githubusercontent.com/47866734/115612312-1d59b580-a2b9-11eb-8f5c-9bdaa2c80a43.png)
 
 
+# Accessing Antlets from Outside of the LAN
+
+Now that we have established the ability to connect to Antlets from within the LAN without the prerequisite of first going to antMan, the next evolution of that concept is to find ways to connect to Antlets without being on the LAN at all.  For example, in Dublin, Champlain's campus building is nearly a half an hour walk away from where students live, and the majority of time in Dublin is not spent at the student center.  Because of this, it's necessary to be able to access everything you need from your dorm, even if it's Internet speed is not nearly as good as the one in Burlington.  There are two solutions that I researched and implemented in order to facilitate this for the final sprint.
+
+## TeamViewer
+
+The first solution that I researched and implemented for this sprint was to use TeamViewer to access the Antlet remotely.  TeamViewer is a remote access and remote control software that allows people to remotely access computers, often to perform technical support. TeamViewer does have a commercial version, but there is also a free version for personal use, which I took advantage of for this sprint.  TeamViewer has clients for a number of different desktop and mobile operating systems.  I installed TeamViewer on the Windows 10 Antlet called W10-1, as well as my laptop.  For this project, I am using W10-1 as a sort of jumpbox, which I can use to remote into other machines in the Antsle appliance that can't be accessed from the outside.
+
+TeamViewer can be downloaded from the link provided **[HERE](https://www.teamviewer.com/en-us/products/teamviewer/)**, and for the purposes of this project, I'm using the free non-commercial version.
