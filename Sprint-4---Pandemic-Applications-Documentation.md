@@ -72,3 +72,10 @@ Now that we have established the ability to connect to Antlets from within the L
 The first solution that I researched and implemented for this sprint was to use TeamViewer to access the Antlet remotely.  TeamViewer is a remote access and remote control software that allows people to remotely access computers, often to perform technical support. TeamViewer does have a commercial version, but there is also a free version for personal use, which I took advantage of for this sprint.  TeamViewer has clients for a number of different desktop and mobile operating systems.  I installed TeamViewer on the Windows 10 Antlet called W10-1, as well as my laptop.  For this project, I am using W10-1 as a sort of jumpbox, which I can use to remote into other machines in the Antsle appliance that can't be accessed from the outside.
 
 TeamViewer can be downloaded from the link provided **[HERE](https://www.teamviewer.com/en-us/products/teamviewer/)**, and for the purposes of this project, I'm using the free non-commercial version.
+
+Once TeamViewer is installed on both your Antlet and the computer you are going to connect to the Antlet with (in my case I'm using my MacBook Pro), you can connect.  If you don't have a TeamViewer account, you can open the application on your Antlet and go to the **Remote Control** tab.  In that tab, you will see an ID and password like the below screenshot.
+
+![image](https://user-images.githubusercontent.com/47866734/115889559-0b475680-a422-11eb-97e6-13e52b001956.png)
+
+To connect to the Antlet, enter the Antlet's ID in the **Partner ID** field, where you should be prompted to enter the Antlet's TeamViewer password.  Once that's been entered correctly, you should be connected to the Antlet via TeamViewer, which will show a TeamViewer dashboard in the lower right hand corner of the screen.
+
