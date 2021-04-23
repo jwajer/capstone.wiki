@@ -79,3 +79,9 @@ Once TeamViewer is installed on both your Antlet and the computer you are going 
 
 To connect to the Antlet, enter the Antlet's ID in the **Partner ID** field, where you should be prompted to enter the Antlet's TeamViewer password.  Once that's been entered correctly, you should be connected to the Antlet via TeamViewer, which will show a TeamViewer dashboard in the lower right hand corner of the screen.
 
+**Perspective from Device TeamViewered Into:**
+
+![image](https://user-images.githubusercontent.com/47866734/115924696-14e6b380-a44e-11eb-8ad1-0349c6b49c2a.png)
+
+**Perspective from Device TeamViewered From: (The screen was cleaned after this, don't worry!)**
+![image](https://user-images.githubusercontent.com/47866734/115925429-1b295f80-a44f-11eb-994c-e39ceb24b603.png)
