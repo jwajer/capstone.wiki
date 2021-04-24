@@ -8,7 +8,8 @@ In the fourth and final sprint of the Spring 2021 semester, I researched the pot
 ## Project Plan
 * Milestones and Deliverables
   * [Sprint 4 Milestone](https://github.com/jwajer/capstone/projects/9)
-  * [Sprint 4 Panopto Video]() **Need Champlain login to view**
+  * [Sprint 4 Part 1 Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=c5e84fcb-f123-4ec1-a2ce-ad1401475ac8) **Need Champlain login to view**
+  * [Sprint 4 Part 2 Video]() **Need Champlain login to view**
   * [[Capstone Implementation Weekly Reflections]]
 * Documentation
   * [[Sprint 4 - Pandemic Applications Documentation]]
