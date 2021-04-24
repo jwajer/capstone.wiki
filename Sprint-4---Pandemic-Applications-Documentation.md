@@ -85,3 +85,40 @@ To connect to the Antlet, enter the Antlet's ID in the **Partner ID** field, whe
 
 **Perspective from Device TeamViewered From: (The screen was cleaned after this, don't worry!)**
 ![image](https://user-images.githubusercontent.com/47866734/115925429-1b295f80-a44f-11eb-994c-e39ceb24b603.png)
+
+## SoftEther VPN
+
+The second method that we will be using to connect to the Antsle appliance from outside it's local LAN is a SoftEther VPN solution.  [SoftEther VPN](https://www.softether.org/) is an open-source free VPN program that was created as an academic project from the University of Tsukuba in Tsukuba, Ibaraki, Japan.  SoftEther works for Windows, Linux, mac, Android, iOS, and even Windows Mobile (for the few people who own a Windows Mobile device).  SoftEther relies upon having a host "server" (in my case it's my desktop PC) and a "client" (which is my MacBook Pro).  This will walk through the process of installing SoftEther VPN from both the client and server perspective, beginning with the server perspective below.
+
+### Downloading SoftEther VPN
+Downloading SoftEther VPN is fairly straightforward.  All you need to do to install it is go to https://www.softether.org, click **Download** in the left hand sidebar, and then select the first **Download SoftEther VPN** link for the primary download server hosted by Azure.
+
+![image](https://user-images.githubusercontent.com/47866734/115972101-770cea80-a51a-11eb-9d35-4807a7377acf.png)
+
+Once that link has been clicked on, you'll be brought to the SoftEther Download Center.  You'll have to select an option from each of the four drop-down boxes.  The options for Windows you'll want are shown here:
+
+![image](https://user-images.githubusercontent.com/47866734/115972196-e8e53400-a51a-11eb-9d56-25e817af822b.png)
+
+For MacOS, we won't be installing the SoftEther VPN Client tiself, instead taking advantage of the existing L2TP connection options that are available in that OS, which will be gone over in detail after the Setting up the SoftEther VPN Server section.
+
+### Setting up the SoftEther VPN Server
+
+Once the file has been downloaded, you'll want to double click on the installer in your Downloads to run it.  Once open, click next and you'll be asked to select what software components to install.  The option we'll want here is the **SoftEther VPN Server**, as seen below.
+
+![image](https://user-images.githubusercontent.com/47866734/115972269-57c28d00-a51b-11eb-89a4-c5a65fb2edea.png)
+
+Once selected, agree to the EULA, proceed through the prompts, and then the SoftEther VPN Server will be installed.  Once installed, double click on the only entry that should be available (localhost).  You'll then need to change the admin password for the server configurator, which once completed, will show the below screen that has setup options.  For the purposes of this sprint, the option that I selected was Remote Access VPN Server as there is only one VPN server in my configuration.
+
+![image](https://user-images.githubusercontent.com/47866734/115972366-e20af100-a51b-11eb-953a-3e2703ecd971.png)
+
+Once that's done, you'll be asked to configure Dynamic DNS Function, which will show your Public IP as well as the assigned Dynamic DNS Hostname.  For privacy purposes, I won't show mine, but by default, it should be vpn followed by a string of random numbers.  After setting up the Dynamic DNS, you'll have to select whether you want to allow connections from iOS and MacOS devices via L2TP/IPSec connections, which I do for the purposes of this lab.
+
+After that's done, you'll need to create at least one user, as well as select a Local Bridge between the virtual Ethernet on the VPN side and the physical Ethernet on the local side, as shown in the below screen.
+
+![image](https://user-images.githubusercontent.com/47866734/115972521-de2b9e80-a51c-11eb-8770-67587659264c.png)
+
+Once a new user has been created, you'll be able to see the Manage Users screen, as shown in the below screenshot.
+
+![image](https://user-images.githubusercontent.com/47866734/115972536-f996a980-a51c-11eb-8300-8bc8d8e546dd.png)
+
+After the user(s) have been created and the local bridge has been defined, the VPN server is operational, but a client has to be established first.
