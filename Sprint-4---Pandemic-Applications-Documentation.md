@@ -122,3 +122,13 @@ Once a new user has been created, you'll be able to see the Manage Users screen,
 ![image](https://user-images.githubusercontent.com/47866734/115972536-f996a980-a51c-11eb-8300-8bc8d8e546dd.png)
 
 After the user(s) have been created and the local bridge has been defined, the VPN server is operational, but a client has to be established first.
+
+### Installing VPN Client
+
+The original plan was to use my MacBook Pro to connect to the VPN server hosted on my Desktop PC.  That plan did not work as intended as despite entering in all of the correct settings and opening ports in the firewall, neither my iPad or MacBook were able to connect to the VPN.  To make sure I wasn't going crazy, I pulled out my old laptop out of the drawer and installed the SoftEther VPN client on that machine.  I was able to do that, and was able to connect to my VPN server hosted on my desktop PC.  I'm unsure what went wrong with getting things working on MacOS, but nevertheless, I was able to persevere and get things working on an old laptop.  I will now walk through the process of getting the SoftEther client installed on Windows.
+
+We will be using the same download link as before, but different options in the drop down menus, the correct ones are listed below.
+
+![image](https://user-images.githubusercontent.com/47866734/115973939-be997380-a526-11eb-956d-bc52ffecfe72.png)
+
+Installing the SoftEther VPN client is similar to the process of installing the SoftEther VPN Server, you click the download link, and run through the installation wizard, saying yes to the EULA.  Once in the client application itself, you'll be asked to create a virtual adapter.  The default name is VPN, which I would suggest keeping as you have to call it VPN or VPN with a number after it.  Once the adapter has been created, you should be all ready to plug in the settings for your VPN connection.  Once the VPN connection settings have been inputted, right click on the VPN entry and select **Connect**.  If everything went as expected, then you should now be connected to your VPN server and are now able to access Antlets.
