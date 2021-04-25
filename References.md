@@ -28,9 +28,11 @@ These are my references as of 10/18/20 for my Capstone project.  Subject to chan
 | | A potentially useful document, that if able to be retrieved via Inter-Library loan, would provide insight on personal cloud mobile learning, which is tangentially close to the objective of my Capstone project.
 | [13](references#13) | Our history. (n.d.). University of Delaware; University of Delaware. Retrieved December 8, 2020, from https://www.udel.edu/home/global/study-abroad/history/
 | | An article from the University of Delaware that discusses their history as the first American university with a study abroad program
-| [14](references#14) | Rob, T. “The Personal Cloud.” Linux Journal, vol. 2013, no. 234, Oct. 2013, pp. 104–13. https://dl-acm-org.cobalt.champlain.edu/doi/10.5555/2541292.2541296. Accessed 11 Sept. 2020.
+| [14](references#14) | Remote access to lan—Softether vpn project. (n.d.). Retrieved April 25, 2021, from https://www.softether.org/4-docs/2-howto/1.VPN_for_On-premise/2.Remote_Access_VPN_to_LAN
+| | The how to article from SoftEther on how to setup Remote Access to LAN, which was very helpful in setting up the VPN
+| [15](references#15) | Rob, T. “The Personal Cloud.” Linux Journal, vol. 2013, no. 234, Oct. 2013, pp. 104–13. https://dl-acm-org.cobalt.champlain.edu/doi/10.5555/2541292.2541296. Accessed 11 Sept. 2020.
 | | An article from Linux Journal written by Rob T. that provides background and information on the personal cloud
-| [15](references#15) | Study Abroad Student Life Champlain College. https://www.champlain.edu/student-life/study-abroad. Accessed 2 Nov. 2020.
+| [16](references#16) | Study Abroad Student Life Champlain College. https://www.champlain.edu/student-life/study-abroad. Accessed 2 Nov. 2020.
 | | Champlain College's page about their study abroad program
-| [16](references#16) | Tajran, A. (2020, April 15). Unable to install NuGet provider for PowerShell. ALI TAJRAN. https://www.alitajran.com/unable-to-install-nuget-provider-for-powershell/. Accessed 21 Feb. 2021.
+| [17](references#17) | Tajran, A. (2020, April 15). Unable to install NuGet provider for PowerShell. ALI TAJRAN. https://www.alitajran.com/unable-to-install-nuget-provider-for-powershell/. Accessed 21 Feb. 2021.
 | | An article from Ali Tajran detailing how to fix an issue that didn't allow the installation of the NuGet package
