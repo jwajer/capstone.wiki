@@ -132,3 +132,7 @@ We will be using the same download link as before, but different options in the 
 ![image](https://user-images.githubusercontent.com/47866734/115973939-be997380-a526-11eb-956d-bc52ffecfe72.png)
 
 Installing the SoftEther VPN client is similar to the process of installing the SoftEther VPN Server, you click the download link, and run through the installation wizard, saying yes to the EULA.  Once in the client application itself, you'll be asked to create a virtual adapter.  The default name is VPN, which I would suggest keeping as you have to call it VPN or VPN with a number after it.  Once the adapter has been created, you should be all ready to plug in the settings for your VPN connection.  Once the VPN connection settings have been inputted, right click on the VPN entry and select **Connect**.  If everything went as expected, then you should now be connected to your VPN server and are now able to access Antlets.
+
+Once the client application has been installed, the GUI is pretty barebones, and looks like the below screenshot.
+
+![image](https://user-images.githubusercontent.com/47866734/115976587-78034380-a53d-11eb-96fe-4a932c9d2c50.png)
