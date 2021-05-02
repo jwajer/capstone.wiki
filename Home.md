@@ -25,7 +25,9 @@ I studied abroad in Dublin, Ireland for the Fall 2019 semester, where the only t
 * Documented the above processes in the below linked documentation pages
 
 # Documentation Explanation
-The documentation for my Capstone is split into seven main pages, plus the References page.  The first page linked, called Capstone Building Blocks, contains links to pages that reference the actions that I took prior to starting any design projects or other sprint projects.  These include topic decomposition, as well as the initial exploration of my chosen Capstone topic and another topic that I didn't end up exploring further.  
+The documentation for my Capstone is split into seven main pages, plus the References page.  The first page linked, called Capstone Building Blocks, contains links to pages that reference the actions that I took prior to starting any design projects or other sprint projects.  These include topic decomposition, as well as the initial exploration of my chosen Capstone topic and another topic that I didn't end up exploring further.
+
+Each of the Design Project and Sprint pages linked below act as their own home page, containing links to the video demo recordings, documentation, references, reflections, and the Kanban dasboard that I relied upon for project management.  Each page also contains a summary of the goals for that particular project, as well as a conclusion that sums up my findings for that project.  
 
 Design Projects 1 and 2 were the sprints that I completed during the Fall 2020 semester.  These Design Projects focused on getting my bearings with the Antsle appliance, creating Antlets for the first time, as well as updating the software to be up to date.  Design Project 1 involved the actual setup of the Antsle appliance, as well as creating Antlets for the first time.  Design Project 2 involved upgrading the Antsle One appliance, upgrading the software on the appliance, as well as determining the hardware limit to the amount of Antlets that can be run at a single time.
 
