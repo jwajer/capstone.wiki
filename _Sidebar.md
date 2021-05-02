@@ -1,3 +1,5 @@
+* [[Design Project 1]]
+* [[Design Project 2]]
 * [[Sprint 1 - SYS 320]]
 * [[Sprint 2 - NET 330]]
 * [[Sprint 3 - SEC 335]]
