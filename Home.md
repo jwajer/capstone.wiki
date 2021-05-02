@@ -24,9 +24,14 @@ I studied abroad in Dublin, Ireland for the Fall 2019 semester, where the only t
 * Implemented TeamViewer on a Windows Antlet and a SoftEther VPN server on my local PC to allow connection to Antlets from outside of the lcoal LAN
 * Documented the above processes in the below linked documentation pages
 
+# Documentation Explanation
+The documentation for my Capstone is split into seven main pages, plus the References page.  The first page linked, called Capstone Building Blocks contains links to pages that reference the actions that I took prior to starting any design projects or other sprint projects.  These include topic decomposition, as well as the initial exploration of my chosen Capstone topic and another topic that I didn't end up exploring further.  
 
+Design Projects 1 and 2 were the sprints that I completed during the Fall 2020 semester.  These Design Projects focused on getting my bearings with the Antsle appliance, creating Antlets for the first time, as well as updating the software to be up to date.
 
-# Capstone Topic Ideas
+Sprints 1 - 4 were the sprints that I completed during the Spring 2021 semester.  The first three sprints focused on implementing a specific class within a virtual environment.  The first sprint focused on SYS 320, the second sprint focused on NET 330, and the third sprint focused on SEC 335.  The fourth and final sprint is called Pandemic Applications, which focused on being able to access the Antlets without needing to go to antMan first, which would be ideal for an education environment as antMan has very powerful capabilities that should only be restricted to administration.
+
+# Links to Documentation
 * [[Antsle Study Abroad Environment]]
 * [[GNS3 Study Abroad Environment]]
 
