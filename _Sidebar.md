@@ -1,4 +1,4 @@
-* [[Design Project 1]]
+* [[Design Project 1   Introduction to Antsle and Antlet Creation]]
 * [[Design Project 2]]
 * [[Sprint 1 - SYS 320]]
 * [[Sprint 2 - NET 330]]
