@@ -8,6 +8,7 @@ In this design project, I am going to upgrade and test the Antsle One appliance 
 * Milestones and Deliverables
   * [Project 2 Milestone](https://github.com/jwajer/capstone/projects/2)
   * [Project 2 Panopto Video](https://champlain.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6afd1af1-b923-4971-b3a5-ac78018abbf1) **Need Champlain login to view**
+  * [[Reflections]]
 * Documentation
   * [[Project 2 Documentation]]
   * [[References]]
