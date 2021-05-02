@@ -31,6 +31,8 @@ Design Projects 1 and 2 were the sprints that I completed during the Fall 2020 s
 
 Sprints 1 - 4 were the sprints that I completed during the Spring 2021 semester.  The first three sprints focused on implementing a specific class within a virtual environment.  The first sprint focused on SYS 320, the second sprint focused on NET 330, and the third sprint focused on SEC 335.  The fourth and final sprint is called Pandemic Applications, which focused on being able to access the Antlets without needing to go to antMan first, which would be ideal for an education environment as antMan has very powerful capabilities that should only be restricted to administration.
 
+In addition, my References that I used to help me successfully complete this Capstone have been linked below in the eponymous References page.
+
 # Links to Documentation
 * [[Capstone Building Blocks]]
 * [[Design Project 1   Introduction to Antsle and Antlet Creation]]
