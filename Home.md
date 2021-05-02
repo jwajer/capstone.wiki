@@ -13,6 +13,19 @@ I studied abroad in Dublin, Ireland for the Fall 2019 semester, where the only t
 * Implement remote access methods for Antlets to be accessed both inside and outside of the LAN without needing to go through antMan first
 * Document the above processes to allow for replication of my work
 
+# Capstone Outcomes
+* Successfully operated the Antsle appliance and facilitated the creation of Antlets
+* Upgraded antMan (Antsle's front end GUI) to the most up to date version
+* Simulated a classroom environment on the Antsle with multiple student accounts, each with a Windows machine and a CentOS web server
+* Successfully created a simulated environment for SYS 320 on the Antsle appliance with a CentOS and Windows Antlet, where I was able to successfully create both PowerShell and Bash scripts linked in the Code repository and in documentation
+* Successfully created a simulated environment for NET 330 on the Antsle environment, where I created Packet Tracer simulated networks and used HAProxy to setup redundant web servers
+* Successfully created a simulated environment for SEC 335 on my local PC to replicate the three phases of a pen test, Recon, Vulnerability Scan, and Exploit using various tools such as Metasploit and Nmap
+* Implemented port forwarding and virtual NICs to allow Antlet access on the local LAN
+* Implemented TeamViewer on a Windows Antlet and a SoftEther VPN server on my local PC to allow connection to Antlets from outside of the lcoal LAN
+* Documented the above processes in the below linked documentation pages
+
+
+
 # Capstone Topic Ideas
 * [[Antsle Study Abroad Environment]]
 * [[GNS3 Study Abroad Environment]]
