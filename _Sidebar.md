@@ -1,4 +1,4 @@
-# Documentation Links
+# Capstone Documentation Navigation
 * [[Home]]
 * [[Capstone Building Blocks]]
 * [[Design Project 1   Introduction to Antsle and Antlet Creation]]
