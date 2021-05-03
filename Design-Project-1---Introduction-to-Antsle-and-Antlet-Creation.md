@@ -1,5 +1,5 @@
 # Project 1 - Introduction to Antsle and Antlet Creation
-In this design project, I am going to configure the Antsle One appliance that was sent to my by Adam Goldstein and test the creation process of both Windows and Linux antlets.  The major steps and deliverables of this project are:
+In this design project, I am going to configure the Antsle One appliance that was sent to my by Adam Goldstein and test the creation process of both Windows and Linux antlets.  The major steps and deliverables of this project were:
 * Configure the Antsle appliance to make it usable
 * Research the process of creating Antlets for Windows and Linux
 * Create Windows and Linux Antlets
